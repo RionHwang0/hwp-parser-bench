@@ -35,7 +35,9 @@ from typing import List, Optional
 
 COVERED = object()  # grid position covered by a span in HTML output
 
-_TAGS = re.compile(r"<[^>]+>")
+# Real tags only: a literal "<" in text (Markdown escapes it as "\<") must not swallow
+# everything up to the next ">".
+_TAGS = re.compile(r"</?[A-Za-z][^<>]*>")
 # Whitespace, Markdown/table markup, bullet glyphs (□ ○ ◦ ▶ …, which parsers render as
 # list markers or drop) and Private Use Area characters (symbol-font bullets). Removed from
 # both ground truth and output, so only real content differences count.
