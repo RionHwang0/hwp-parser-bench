@@ -1,0 +1,168 @@
+{
+ "name": "04_rowspan_groups",
+ "description": "Category column with vertically merged cells, as in budget tables",
+ "blocks": [
+  {
+   "type": "table",
+   "rows": 9,
+   "cols": 3,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "분야"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "사업명"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "예산(억 원)"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 3,
+     "colspan": 1,
+     "text": "디지털"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "AI 바우처"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "306"
+    },
+    {
+     "row": 2,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "클라우드 전환"
+    },
+    {
+     "row": 2,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "9"
+    },
+    {
+     "row": 3,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "데이터 댐"
+    },
+    {
+     "row": 3,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "244"
+    },
+    {
+     "row": 4,
+     "col": 0,
+     "rowspan": 2,
+     "colspan": 1,
+     "text": "복지"
+    },
+    {
+     "row": 4,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "돌봄 지원"
+    },
+    {
+     "row": 4,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "261"
+    },
+    {
+     "row": 5,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "주거 급여"
+    },
+    {
+     "row": 5,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "287"
+    },
+    {
+     "row": 6,
+     "col": 0,
+     "rowspan": 3,
+     "colspan": 1,
+     "text": "교육"
+    },
+    {
+     "row": 6,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "디지털 교과서"
+    },
+    {
+     "row": 6,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "495"
+    },
+    {
+     "row": 7,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "AI 튜터"
+    },
+    {
+     "row": 7,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "209"
+    },
+    {
+     "row": 8,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "교원 연수"
+    },
+    {
+     "row": 8,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "105"
+    }
+   ]
+  }
+ ],
+ "footnotes": []
+}

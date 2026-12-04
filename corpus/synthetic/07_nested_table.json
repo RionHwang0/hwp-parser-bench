@@ -1,0 +1,114 @@
+{
+ "name": "07_nested_table",
+ "description": "A table inside a table cell",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "세부 일정은 아래 표와 같다."
+  },
+  {
+   "type": "table",
+   "rows": 3,
+   "cols": 2,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "단계"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "내용"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "1단계"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "기획"
+    },
+    {
+     "row": 2,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "2단계"
+    },
+    {
+     "row": 2,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "세부 일정"
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "rows": 2,
+   "cols": 3,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "월"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "작업"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "담당"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "3월"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "설계"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "개발팀"
+    }
+   ],
+   "nested_in": 1,
+   "nested_cell": [
+    2,
+    1
+   ]
+  }
+ ],
+ "footnotes": []
+}

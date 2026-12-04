@@ -1,0 +1,22 @@
+{
+ "name": "09_footnotes",
+ "description": "Paragraphs with footnotes",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "디지털플랫폼정부 실현계획을 발표했다."
+  },
+  {
+   "type": "p",
+   "text": "공공 초거대 AI 활용 지침을 마련한다."
+  },
+  {
+   "type": "p",
+   "text": "자세한 사항은 별도로 안내한다."
+  }
+ ],
+ "footnotes": [
+  "2023년 4월 14일 대통령 주재 회의에서 발표",
+  "행정안전부·과학기술정보통신부 공동 지침"
+ ]
+}

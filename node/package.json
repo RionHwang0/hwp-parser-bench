@@ -1,0 +1,8 @@
+{
+  "name": "hwp-parser-bench-node",
+  "private": true,
+  "description": "Node.js parsers under test",
+  "dependencies": {
+    "kordoc": "4.25.41"
+  }
+}

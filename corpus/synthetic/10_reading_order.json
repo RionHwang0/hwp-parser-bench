@@ -1,0 +1,136 @@
+{
+ "name": "10_reading_order",
+ "description": "Text and tables interleaved; checks that order is kept",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "1번째 표 앞의 설명 문단이다."
+  },
+  {
+   "type": "table",
+   "rows": 2,
+   "cols": 2,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표1 항목"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표1 값"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표1-가"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "1"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "1번째 표 뒤의 해설 문단이다."
+  },
+  {
+   "type": "p",
+   "text": "2번째 표 앞의 설명 문단이다."
+  },
+  {
+   "type": "table",
+   "rows": 2,
+   "cols": 2,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표2 항목"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표2 값"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표2-가"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "73"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "2번째 표 뒤의 해설 문단이다."
+  },
+  {
+   "type": "p",
+   "text": "3번째 표 앞의 설명 문단이다."
+  },
+  {
+   "type": "table",
+   "rows": 2,
+   "cols": 2,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표3 항목"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표3 값"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "표3-가"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "38"
+    }
+   ]
+  },
+  {
+   "type": "p",
+   "text": "3번째 표 뒤의 해설 문단이다."
+  }
+ ],
+ "footnotes": []
+}

@@ -1,0 +1,112 @@
+{
+ "name": "05_form_layout",
+ "description": "Application-form layout mixing row and column spans",
+ "blocks": [
+  {
+   "type": "table",
+   "rows": 6,
+   "cols": 4,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 4,
+     "text": "신청서"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "성명"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "홍길동"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "생년월일"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "1990. 1. 1."
+    },
+    {
+     "row": 2,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "주소"
+    },
+    {
+     "row": 2,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 3,
+     "text": "세종특별자치시 도움6로 42"
+    },
+    {
+     "row": 3,
+     "col": 0,
+     "rowspan": 2,
+     "colspan": 1,
+     "text": "연락처"
+    },
+    {
+     "row": 3,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "전화"
+    },
+    {
+     "row": 3,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 2,
+     "text": "010-1234-5678"
+    },
+    {
+     "row": 4,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "이메일"
+    },
+    {
+     "row": 4,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 2,
+     "text": "hong@example.go.kr"
+    },
+    {
+     "row": 5,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "신청 내용"
+    },
+    {
+     "row": 5,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 3,
+     "text": "디지털 역량 강화 교육 수강을 신청합니다."
+    }
+   ]
+  }
+ ],
+ "footnotes": []
+}

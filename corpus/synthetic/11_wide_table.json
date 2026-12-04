@@ -1,0 +1,182 @@
+{
+ "name": "11_wide_table",
+ "description": "A 12-column monthly table",
+ "blocks": [
+  {
+   "type": "table",
+   "rows": 2,
+   "cols": 12,
+   "cells": [
+    {
+     "row": 0,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "1월"
+    },
+    {
+     "row": 0,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "2월"
+    },
+    {
+     "row": 0,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "3월"
+    },
+    {
+     "row": 0,
+     "col": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "4월"
+    },
+    {
+     "row": 0,
+     "col": 4,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "5월"
+    },
+    {
+     "row": 0,
+     "col": 5,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "6월"
+    },
+    {
+     "row": 0,
+     "col": 6,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "7월"
+    },
+    {
+     "row": 0,
+     "col": 7,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "8월"
+    },
+    {
+     "row": 0,
+     "col": 8,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "9월"
+    },
+    {
+     "row": 0,
+     "col": 9,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "10월"
+    },
+    {
+     "row": 0,
+     "col": 10,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "11월"
+    },
+    {
+     "row": 0,
+     "col": 11,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "12월"
+    },
+    {
+     "row": 1,
+     "col": 0,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "374"
+    },
+    {
+     "row": 1,
+     "col": 1,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "903"
+    },
+    {
+     "row": 1,
+     "col": 2,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "266"
+    },
+    {
+     "row": 1,
+     "col": 3,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "611"
+    },
+    {
+     "row": 1,
+     "col": 4,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "146"
+    },
+    {
+     "row": 1,
+     "col": 5,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "686"
+    },
+    {
+     "row": 1,
+     "col": 6,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "825"
+    },
+    {
+     "row": 1,
+     "col": 7,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "304"
+    },
+    {
+     "row": 1,
+     "col": 8,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "180"
+    },
+    {
+     "row": 1,
+     "col": 9,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "117"
+    },
+    {
+     "row": 1,
+     "col": 10,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "969"
+    },
+    {
+     "row": 1,
+     "col": 11,
+     "rowspan": 1,
+     "colspan": 1,
+     "text": "369"
+    }
+   ]
+  }
+ ],
+ "footnotes": []
+}

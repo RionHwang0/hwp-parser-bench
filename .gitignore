@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+node/node_modules/
+corpus/public/files/
+results/work/
+results/outputs/
