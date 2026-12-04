@@ -1,0 +1,32 @@
+name: Add or tune a parser / 파서 추가·설정
+description: Propose a parser to benchmark, or a better way to call one.
+title: "parser: "
+labels: ["parser"]
+body:
+  - type: input
+    id: parser
+    attributes:
+      label: Parser / 파서
+      description: Name and repository or package URL.
+    validations:
+      required: true
+  - type: checkboxes
+    id: formats
+    attributes:
+      label: Formats / 형식
+      options:
+        - label: HWP 5.0
+        - label: HWPX
+  - type: textarea
+    id: call
+    attributes:
+      label: How to call it / 호출 방법
+      description: The documented way to convert one file to Markdown or HTML, and any option recommended for RAG.
+    validations:
+      required: true
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Author / 작성자
+      options:
+        - label: I maintain this parser and can open the pull request.

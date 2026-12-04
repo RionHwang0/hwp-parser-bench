@@ -2,7 +2,7 @@
 
     python -m bench.run                       # all corpora
     python -m bench.run --corpus synthetic    # one corpus
-    python -m bench.run --parsers unhwp kordoc
+    python -m bench.run --parsers unhwp kordoc   # rerun some parsers, keep the others' results
 
 Each (parser, document) pair runs in its own process with a timeout. Inside
 that process the parser is called once to warm up (imports, JIT, caches) and
@@ -19,10 +19,9 @@ import os
 import subprocess
 import sys
 import time
-from importlib import metadata
 from pathlib import Path
 
-from .parsers import PARSERS
+from .parsers import PARSERS, parser_version
 from .reference import extract, extract_hwp_preview
 from .score import score
 
@@ -42,22 +41,6 @@ elapsed = time.perf_counter() - start
 open(out, "w", encoding="utf-8").write(text)
 print(json.dumps({"format": fmt, "seconds": elapsed}))
 """
-
-VERSIONS = {
-    "unhwp": "unhwp", "pyhwp2md": "pyhwp2md", "hwpx2md": "hwpx2md", "airun-hwp": "airun-hwp",
-    "openhanji": "openhanji", "pyhwpxlib": "pyhwpxlib", "pyhwp": "pyhwp", "pyhwp-txt": "pyhwp",
-}
-
-
-def parser_version(name: str) -> str:
-    if name == "kordoc":
-        pkg = ROOT / "node" / "node_modules" / "kordoc" / "package.json"
-        return json.loads(pkg.read_text())["version"] if pkg.exists() else "?"
-    try:
-        return metadata.version(VERSIONS[name])
-    except metadata.PackageNotFoundError:
-        return "?"
-
 
 def documents(corpus: str):
     """Yield (doc_id, path, truth) for a corpus."""
@@ -87,6 +70,14 @@ def documents(corpus: str):
 def run(corpora, parsers):
     RESULTS.mkdir(exist_ok=True)
     rows = []
+    # Results of the parsers and corpora not rerun are kept, so a contributor can run
+    # just the parser they are adding.
+    previous = RESULTS / "results.json"
+    kept_rows, versions = [], {}
+    if previous.exists():
+        data = json.loads(previous.read_text(encoding="utf-8"))
+        kept_rows = [r for r in data["rows"] if not (r["parser"] in parsers and r["corpus"] in corpora)]
+        versions = {name: v for name, v in data["versions"].items() if name in PARSERS}
     for corpus in corpora:
         for doc_id, path, truth in documents(corpus):
             fmt_in = path.suffix.lstrip(".")
@@ -119,9 +110,12 @@ def run(corpora, parsers):
                 rows.append(row)
                 print(f"{corpus:10} {doc_id:32} {name:10} {row['status']:7}"
                       f" text={_fmt(row.get('text'))} cells={_fmt(row.get('table_cells'))}", flush=True)
-    versions = {name: parser_version(name) for name in parsers}
+    versions.update({name: parser_version(name) for name in parsers})
+    kept_rows = [r for r in kept_rows if r["parser"] in PARSERS]
+    order = {name: i for i, name in enumerate(PARSERS)}
+    all_rows = sorted(kept_rows + rows, key=lambda r: (r["corpus"], r["doc"], order.get(r["parser"], 0)))
     (RESULTS / "results.json").write_text(
-        json.dumps({"versions": versions, "rows": rows}, ensure_ascii=False, indent=1), encoding="utf-8"
+        json.dumps({"versions": versions, "rows": all_rows}, ensure_ascii=False, indent=1), encoding="utf-8"
     )
     return rows
 

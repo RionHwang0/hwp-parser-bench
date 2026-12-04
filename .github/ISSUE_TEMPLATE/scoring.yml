@@ -1,0 +1,18 @@
+name: Scoring problem / 채점 문제
+description: A score that does not match what a reader would say.
+title: "scoring: "
+labels: ["scoring"]
+body:
+  - type: input
+    id: case
+    attributes:
+      label: Document and parser / 문서와 파서
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output and expected result / 출력과 기대 결과
+      description: The relevant part of results/outputs/<corpus>/<parser>/<doc>.out and what you expected.
+    validations:
+      required: true

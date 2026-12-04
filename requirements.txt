@@ -6,5 +6,6 @@ airun-hwp==0.3.1
 openhanji==0.1.0
 pyhwpxlib==0.18.3
 pyhwp==0.1b15
+xberg==1.5.5
 # Corpus generation (not benchmarked)
 python-hwpx==7.1.0

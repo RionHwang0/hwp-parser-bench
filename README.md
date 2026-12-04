@@ -10,7 +10,7 @@ Since May 2026, Korean government systems must exchange documents as HWPX, and
 at least seven open-source parsers now convert HWP/HWPX to Markdown or HTML for
 LLMs. Their READMEs all say "tables supported". This benchmark checks.
 
-## Results (2026-12-04)
+## Results (2026-12-05)
 
 ### Public documents: 50 government press releases
 
@@ -25,7 +25,8 @@ downloaded from [korea.kr](https://www.korea.kr). Scores in %.
 | [kordoc](https://github.com/chrisryugj/kordoc) 4.25.41 | **100.0** | **100.0** | 89.7 | 84.0 | 321 |
 | [hwpx2md](https://pypi.org/project/hwpx2md/) 0.1.0 | 96.4 | 98.9 | **99.0** | **93.6** | 11 |
 | [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 96.4 | 98.9 | **99.0** | **93.6** | 13 |
-| [pyhwpxlib](https://pypi.org/project/pyhwpxlib/) 0.18.3 (HTML) | 99.7 | **100.0** | 75.1 | 50.5 | 103 |
+| [pyhwpxlib](https://pypi.org/project/pyhwpxlib/) 0.18.3 (HTML) | 99.9 | **100.0** | 75.1 | 50.5 | 103 |
+| [xberg](https://github.com/xberg-io/xberg) 1.5.5 | **100.0** | **100.0** | 72.3 | 49.5 | 6 |
 | [pyhwp2md](https://pypi.org/project/pyhwp2md/) 0.1.3 | 99.2 | 98.9 | 71.5 | 47.5 | 10 |
 | [airun-hwp](https://pypi.org/project/airun-hwp/) 0.3.1 | 96.4 | 98.9 | 71.5 | 47.5 | 81 |
 
@@ -33,11 +34,12 @@ downloaded from [korea.kr](https://www.korea.kr). Scores in %.
 
 | Parser | Text | Median ms |
 |---|---|---|
-| hwpx2md 0.1.0 | **99.1** | 8 |
-| unhwp 0.24.2 | **99.1** | **1** |
-| kordoc 4.25.41 | 99.0 | 246 |
-| [pyhwp](https://github.com/mete0r/pyhwp) 0.1b15 (`hwp5html`) | 82.6 | 310 |
-| pyhwp 0.1b15 (`hwp5txt`) | 44.8 | 189 |
+| hwpx2md 0.1.0 | **99.7** | 9 |
+| unhwp 0.24.2 | **99.7** | **1** |
+| kordoc 4.25.41 | **99.7** | 256 |
+| xberg 1.5.5 | 98.8 | 3 |
+| [pyhwp](https://github.com/mete0r/pyhwp) 0.1b15 (`hwp5html`) | 82.6 | 303 |
+| pyhwp 0.1b15 (`hwp5txt`) | 44.5 | 189 |
 | pyhwp2md 0.1.3 | 23.7 | 97 |
 
 Every parser opened every file; there were no crashes or timeouts.
@@ -58,6 +60,7 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
 | pyhwpxlib | 91.8 | 70.0 | 0.0 | – (HWPX only) |
 | pyhwp2md | 91.8 | 65.0 | 0.0 | 7.8 |
 | airun-hwp | 86.8 | 60.0 | 0.0 | – (HWPX only) |
+| xberg | 86.8 | 65.0 | 100.0 | 95.0 |
 | pyhwp (`hwp5html`) | – (HWP only) | – | 0.0 | 100.0 |
 
 ## What the numbers say
@@ -83,6 +86,13 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
   [airun-hwp#2](https://github.com/chaeya/airun-hwp/pull/2). With the patches,
   openhanji scores 99.8% text and 100% exact tables on the public HWPX set,
   and airun-hwp 100% on both. hwpx2md has no public repository to send a fix to.
+  [xberg](https://github.com/xberg-io/xberg) has four pull requests open
+  (#3742 merged cells in HWPX, #3743 HWP table order, #3744 nested tables,
+  #3746 HWP spaces swallowing text): together they bring its public HWPX
+  tables to 96.9% of cells and 98.0% exact, and its HWP text to 100% in
+  reading order. Two [pyhwp](https://github.com/mete0r/pyhwp) pull requests
+  (#248 text inside fields, #249 footnotes) take `hwp5html` from 82.6% to
+  100% text on the public HWP set and from 0% to 100% footnotes.
   Results above are for the released versions.
 - **hwpx2md and openhanji reproduce real tables best** (99.0% of cells),
   apart from the line-break issue above.
@@ -90,6 +100,13 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
   one-column tables as title boxes. kordoc and unhwp turn some boxes into
   prose; this benchmark treats that as correct (see Scoring) and only scores
   tables with at least two rows and two columns as tables.
+- **xberg reads all the text but loses table structure and order.** Its
+  HWPX path shifts cells under a vertically merged cell one column left, and
+  its HWP path moves every table to the end of its section (55.2% of
+  paragraphs in order).
+- **pyhwp's `hwp5html` drops text inside fields.** Government templates put
+  the body in click-here fields (누름틀), so whole body paragraphs disappear
+  (82.6% text).
 - **pyhwp2md's HWP path renders whole documents as table rows**, losing
   most text and all structure (23.7% text); its HWPX path works.
 
@@ -146,7 +163,7 @@ never cost points; only missing, garbled or misplaced content does.
 - python-hwpx builds the synthetic corpus, so it is not benchmarked.
 
 Corrections are welcome. If a parser is configured wrongly here, please open
-an issue or a pull request against [`bench/parsers.py`](bench/parsers.py).
+an issue or a pull request against its adapter in [`bench/adapters/`](bench/adapters/).
 
 ## Run it
 
@@ -162,8 +179,23 @@ python -m bench.report                    # write results/summary.md
 ```
 
 Outputs of every parser for every document are kept under `results/outputs/`
-after a run, so any score can be checked by hand. To add a parser, write an
-adapter in [`bench/parsers.py`](bench/parsers.py) that returns Markdown or HTML.
+after a run, so any score can be checked by hand.
+
+## Add your parser
+
+Each parser is one small file in [`bench/adapters/`](bench/adapters/). Copy
+[`_template.py`](bench/adapters/_template.py), fill in four lines and a
+`convert()` function, then run only your parser:
+
+```bash
+python -m bench.run --parsers my-parser   # other parsers' results are kept
+python -m bench.report
+```
+
+Open a pull request with the adapter, the requirement line and the updated
+`results/`. Parser authors are especially welcome; see
+[CONTRIBUTING.md](CONTRIBUTING.md) for details, including how to propose test
+documents.
 
 ## License
 
@@ -174,11 +206,16 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 
 ## 한국어 요약
 
-공개된 HWP/HWPX → Markdown 파서 8종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 50건(HWPX 25, HWP 25)과 정답이 있는 합성 문서 12종입니다.
+공개된 HWP/HWPX → Markdown 파서 9종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 50건(HWPX 25, HWP 25)과 정답이 있는 합성 문서 12종입니다.
 
 - **unhwp와 kordoc이 가장 무난합니다.** HWP와 HWPX를 모두 읽고, 본문 누락이 없고, 각주도 보존합니다. unhwp는 매우 빠르고(문서당 1~3ms), kordoc은 PDF·DOCX·스캔 이미지까지 처리합니다.
 - **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 96.4%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.
 - **병합 셀을 무시하는 파서(pyhwpxlib, pyhwp2md, airun-hwp)는** 2단 머리글 표에서 값이 엉뚱한 열에 붙습니다. 글자는 다 남아 있어도 LLM은 잘못된 숫자를 잘못된 연도와 짝지어 읽게 됩니다.
 - **표 구조 재현은 hwpx2md와 openhanji가 가장 좋습니다(셀 99.0%).** 다만 위의 줄바꿈 문제가 있습니다.
 
+- **xberg는 글자는 다 읽지만 표 구조와 순서를 잃습니다.** HWPX에서는 세로 병합 셀 아래 칸이 왼쪽으로 밀리고, HWP에서는 표가 구역 끝으로 몰립니다. 고친 PR 4건을 올려 두었습니다.
+- **pyhwp `hwp5html`은 누름틀 안의 글자를 버립니다.** 정부 서식은 본문을 누름틀에 넣는 경우가 많아 본문 문단이 통째로 빠집니다(82.6%). 고친 PR을 올려 두었습니다.
+
 채점 방식, 정답 생성 방법, 한계는 위 영문 본문에 있습니다. 설정이 잘못된 파서가 있으면 이슈나 PR로 알려 주세요.
+
+**파서를 직접 추가해 주세요.** 파서 하나가 [`bench/adapters/`](bench/adapters/)의 작은 파일 하나입니다. [`_template.py`](bench/adapters/_template.py)를 복사해 채우고 `python -m bench.run --parsers 내-파서`로 내 파서만 돌린 뒤 PR을 보내면 됩니다. 자세한 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
