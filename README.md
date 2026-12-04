@@ -77,6 +77,13 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
   `구분 | 2025년 | 2026년` lands over the wrong columns and every value below
   it is misattributed. The text is all there (98.9–100% table text) but an
   LLM reading the table will pair the wrong numbers with the wrong years.
+- **Fixes submitted upstream:** line breaks in
+  [openhanji#6](https://github.com/sxa-lab/openhanji/pull/6) and
+  [airun-hwp#1](https://github.com/chaeya/airun-hwp/pull/1), merged cells in
+  [airun-hwp#2](https://github.com/chaeya/airun-hwp/pull/2). With the patches,
+  openhanji scores 99.8% text and 100% exact tables on the public HWPX set,
+  and airun-hwp 100% on both. hwpx2md has no public repository to send a fix to.
+  Results above are for the released versions.
 - **hwpx2md and openhanji reproduce real tables best** (99.0% of cells),
   apart from the line-break issue above.
 - **Layout tables are handled differently.** Press releases use one-row or
