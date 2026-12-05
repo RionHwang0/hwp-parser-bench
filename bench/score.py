@@ -47,9 +47,21 @@ _NOISE = re.compile(
 )
 
 
+# Markdown that carries no document text of its own: an image (``![alt](src)``, which a
+# parser may place mid-sentence where the picture is anchored) goes; a link keeps only
+# its label, since the URL is usually the label repeated; an autolink keeps its URL. An
+# escaped bracket (``\[``) is text, not markup.
+_MD_IMAGE = re.compile(r"(?<!\\)!\[[^\]\n]*\]\([^)\s]*(?:\s+\"[^\"]*\")?\)")
+_MD_LINK = re.compile(r"(?<!\\)\[((?:\\.|[^\]\\\n])*)\]\([^)\s]*(?:\s+\"[^\"]*\")?\)")
+_AUTOLINK = re.compile(r"<((?:https?|ftp|mailto):[^<>\s]+)>")
+
+
 def norm(text: Optional[str]) -> str:
     if not text:
         return ""
+    text = _MD_IMAGE.sub("", text)
+    text = _MD_LINK.sub(r"\1", text)
+    text = _AUTOLINK.sub(r"\1", text)
     text = html.unescape(_TAGS.sub("", text))
     return _NOISE.sub("", text)
 

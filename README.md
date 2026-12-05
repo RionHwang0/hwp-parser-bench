@@ -21,10 +21,10 @@ downloaded from [korea.kr](https://www.korea.kr). Scores in %.
 
 | Parser | Text | Table text | Table cells | Tables exact | Median ms |
 |---|---|---|---|---|---|
-| [unhwp](https://github.com/iyulab/unhwp) 0.24.2 | **100.0** | **100.0** | 95.5 | 87.4 | **3** |
-| [kordoc](https://github.com/chrisryugj/kordoc) 4.25.41 | **100.0** | **100.0** | 89.7 | 84.0 | 321 |
-| [hwpx2md](https://pypi.org/project/hwpx2md/) 0.1.0 | 96.4 | 98.9 | **99.0** | **93.6** | 11 |
-| [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 96.4 | 98.9 | **99.0** | **93.6** | 13 |
+| [unhwp](https://github.com/iyulab/unhwp) 0.24.2 | **100.0** | **100.0** | 96.9 | **98.0** | **3** |
+| [kordoc](https://github.com/chrisryugj/kordoc) 4.25.41 | **100.0** | **100.0** | 90.5 | 84.0 | 321 |
+| [hwpx2md](https://pypi.org/project/hwpx2md/) 0.1.0 | 96.4 | 98.9 | **99.0** | 93.6 | 11 |
+| [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 96.4 | 98.9 | **99.0** | 93.6 | 13 |
 | [pyhwpxlib](https://pypi.org/project/pyhwpxlib/) 0.18.3 (HTML) | 99.9 | **100.0** | 75.1 | 50.5 | 103 |
 | [xberg](https://github.com/xberg-io/xberg) 1.5.5 | **100.0** | **100.0** | 72.3 | 49.5 | 6 |
 | [pyhwp2md](https://pypi.org/project/pyhwp2md/) 0.1.3 | 99.2 | 98.9 | 71.5 | 47.5 | 10 |
@@ -34,9 +34,9 @@ downloaded from [korea.kr](https://www.korea.kr). Scores in %.
 
 | Parser | Text | Median ms |
 |---|---|---|
-| hwpx2md 0.1.0 | **99.7** | 9 |
-| unhwp 0.24.2 | **99.7** | **1** |
-| kordoc 4.25.41 | **99.7** | 256 |
+| unhwp 0.24.2 | **100.0** | **1** |
+| kordoc 4.25.41 | **100.0** | 256 |
+| hwpx2md 0.1.0 | 99.7 | 9 |
 | xberg 1.5.5 | 98.8 | 3 |
 | [pyhwp](https://github.com/mete0r/pyhwp) 0.1b15 (`hwp5html`) | 82.6 | 303 |
 | pyhwp 0.1b15 (`hwp5txt`) | 44.5 | 189 |
@@ -94,8 +94,9 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
   (#248 text inside fields, #249 footnotes) take `hwp5html` from 82.6% to
   100% text on the public HWP set and from 0% to 100% footnotes.
   Results above are for the released versions.
-- **hwpx2md and openhanji reproduce real tables best** (99.0% of cells),
-  apart from the line-break issue above.
+- **On real tables, hwpx2md and openhanji place the most cells right**
+  (99.0%), apart from the line-break issue above, and **unhwp gets the most
+  tables exactly right** (98.0%).
 - **Layout tables are handled differently.** Press releases use one-row or
   one-column tables as title boxes. kordoc and unhwp turn some boxes into
   prose; this benchmark treats that as correct (see Scoring) and only scores
@@ -114,7 +115,9 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
 
 All text comparisons remove whitespace, Markdown/HTML markup, bullet glyphs
 (□ ○ ◦ ․ -) and symbol-font characters from both sides, so formatting choices
-never cost points; only missing, garbled or misplaced content does.
+never cost points; only missing, garbled or misplaced content does. Markdown
+images are dropped (a parser may place one mid-sentence where the picture is
+anchored), links count as their label and autolinks as their URL.
 
 | Metric | Meaning |
 |---|---|
@@ -211,7 +214,7 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 - **unhwp와 kordoc이 가장 무난합니다.** HWP와 HWPX를 모두 읽고, 본문 누락이 없고, 각주도 보존합니다. unhwp는 매우 빠르고(문서당 1~3ms), kordoc은 PDF·DOCX·스캔 이미지까지 처리합니다.
 - **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 96.4%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.
 - **병합 셀을 무시하는 파서(pyhwpxlib, pyhwp2md, airun-hwp)는** 2단 머리글 표에서 값이 엉뚱한 열에 붙습니다. 글자는 다 남아 있어도 LLM은 잘못된 숫자를 잘못된 연도와 짝지어 읽게 됩니다.
-- **표 구조 재현은 hwpx2md와 openhanji가 가장 좋습니다(셀 99.0%).** 다만 위의 줄바꿈 문제가 있습니다.
+- **실제 표에서 칸을 가장 정확히 놓는 것은 hwpx2md와 openhanji(셀 99.0%)이고, 표 전체가 정답과 똑같은 비율은 unhwp가 가장 높습니다(98.0%).** hwpx2md와 openhanji에는 위의 줄바꿈 문제가 있습니다.
 
 - **xberg는 글자는 다 읽지만 표 구조와 순서를 잃습니다.** HWPX에서는 세로 병합 셀 아래 칸이 왼쪽으로 밀리고, HWP에서는 표가 구역 끝으로 몰립니다. 고친 PR 4건을 올려 두었습니다.
 - **pyhwp `hwp5html`은 누름틀 안의 글자를 버립니다.** 정부 서식은 본문을 누름틀에 넣는 경우가 많아 본문 문단이 통째로 빠집니다(82.6%). 고친 PR을 올려 두었습니다.
