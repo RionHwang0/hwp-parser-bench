@@ -52,6 +52,31 @@ def _paragraph_text(p) -> str:
     return "".join(parts)
 
 
+def _box_texts(p) -> list:
+    """Paragraph texts of the text boxes (``<hp:drawText>``) and drawing captions anchored in
+    a paragraph, outside its tables and notes, in document order. Parsers write them either
+    inline or as paragraphs after the anchor; both read the same once whitespace is gone."""
+    texts = []
+
+    def walk(node, in_drawing=False):
+        for child in node:
+            name = _local(child.tag)
+            if name in ("tbl", "footNote", "endNote"):
+                continue
+            if name == "drawText" or (name == "caption" and in_drawing):
+                for q in child.iter(f"{HP}p"):
+                    text = _paragraph_text(q).strip()
+                    if text:
+                        texts.append(text)
+                continue
+            if name == "subList":
+                continue
+            walk(child, in_drawing or name in ("rect", "ellipse", "polygon", "curve", "arc", "container", "pic", "line", "connectLine", "textart"))
+
+    walk(p)
+    return texts
+
+
 def _cell(tc) -> dict:
     addr = tc.find(f"{HP}cellAddr")
     span = tc.find(f"{HP}cellSpan")
@@ -62,6 +87,7 @@ def _cell(tc) -> dict:
             text = _paragraph_text(p).strip()
             if text:
                 texts.append(text)
+            texts.extend(_box_texts(p))
     return {
         "row": int(addr.get("rowAddr")),
         "col": int(addr.get("colAddr")),
@@ -93,6 +119,8 @@ def extract(path: Path) -> dict:
                 text = _paragraph_text(p).strip()
                 if text and nested_in is None:
                     blocks.append({"type": "p", "text": text})
+                if nested_in is None:
+                    blocks.extend({"type": "p", "text": box} for box in _box_texts(p))
                 for node in p.iter():
                     tag = _local(node.tag)
                     if tag in ("footNote", "endNote"):

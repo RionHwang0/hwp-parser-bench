@@ -37,14 +37,14 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0
 
 | Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|
-| hwpx2md | 25/25 | 96.4 | 99.8 | – | 98.9 | 99.0 | 93.6 | 10 |
-| openhanji | 25/25 | 96.4 | 99.8 | – | 98.9 | 99.0 | 93.6 | 13 |
+| hwpx2md | 25/25 | 96.5 | 98.9 | – | 98.9 | 99.0 | 93.6 | 10 |
+| openhanji | 25/25 | 96.5 | 98.9 | – | 98.9 | 99.0 | 93.6 | 13 |
 | unhwp | 25/25 | 100.0 | 100.0 | – | 100.0 | 96.9 | 98.0 | 3 |
 | kordoc | 25/25 | 100.0 | 100.0 | – | 100.0 | 90.5 | 84.0 | 303 |
 | pyhwpxlib | 25/25 | 99.9 | 97.5 | – | 100.0 | 75.1 | 50.5 | 103 |
 | xberg | 25/25 | 100.0 | 100.0 | – | 100.0 | 72.3 | 49.5 | 6 |
-| pyhwp2md | 25/25 | 99.2 | 37.1 | – | 98.9 | 71.5 | 47.5 | 10 |
-| airun-hwp | 25/25 | 96.4 | 99.8 | – | 98.9 | 71.5 | 47.5 | 81 |
+| pyhwp2md | 25/25 | 99.2 | 37.3 | – | 98.9 | 71.5 | 47.5 | 10 |
+| airun-hwp | 25/25 | 96.5 | 98.9 | – | 98.9 | 71.5 | 47.5 | 81 |
 
 ## Public HWP (government press releases, reference from Hancom's preview text)
 

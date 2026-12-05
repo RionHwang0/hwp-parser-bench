@@ -57,12 +57,15 @@ _MD_LINK = re.compile(r"(?<!\\)\[((?:\\.|[^\]\\\n])*)\]\((?:\\.|[^)\s\\])*(?:\s+
 _AUTOLINK = re.compile(r"<((?:https?|ftp|mailto):[^<>\s]+)>")
 
 
-def norm(text: Optional[str]) -> str:
+def norm(text: Optional[str], output: bool = False) -> str:
+    """Text reduced to what is compared. ``output`` marks parser output: only there is
+    ``[label](url)`` Markdown; in a document it is text (``[긴급](가칭) 신축공사``)."""
     if not text:
         return ""
-    text = _MD_IMAGE.sub("", text)
-    text = _MD_LINK.sub(r"\1", text)
-    text = _AUTOLINK.sub(r"\1", text)
+    if output:
+        text = _MD_IMAGE.sub("", text)
+        text = _MD_LINK.sub(r"\1", text)
+        text = _AUTOLINK.sub(r"\1", text)
     text = html.unescape(_TAGS.sub("", text))
     return _NOISE.sub("", text)
 
@@ -177,7 +180,7 @@ def output_tables(text: str, fmt: str) -> list:
 def _cell_matches(out, expected: str, lenient_prefix: bool) -> bool:
     if out is COVERED or out is None:
         return expected == ""
-    got, want = norm(out), norm(expected)
+    got, want = norm(out, output=True), norm(expected)
     if got == want:
         return True
     return lenient_prefix and want != "" and got.startswith(want)
@@ -199,7 +202,7 @@ def score_table(expected: dict, grid: list, has_nested: set) -> tuple:
                     continue
                 rr, cc = r + dr, c + dc
                 value = grid[rr][cc] if rr < len(grid) and cc < len(grid[rr]) else None
-                if not (value is COVERED or value is None or norm(value) in ("", norm(cell["text"]))):
+                if not (value is COVERED or value is None or norm(value, output=True) in ("", norm(cell["text"]))):
                     covered_ok = False
     shape_ok = len(grid) == expected["rows"] and all(len(row) == expected["cols"] for row in grid)
     return correct, len(anchors), bool(correct == len(anchors) and covered_ok and shape_ok)
@@ -213,7 +216,7 @@ def is_data_table(block: dict) -> bool:
 
 
 def score(truth: dict, output: str, fmt: str) -> dict:
-    plain = norm(output)
+    plain = norm(output, output=True)
     paragraphs = []
     for block in truth["blocks"]:
         if block["type"] == "p":

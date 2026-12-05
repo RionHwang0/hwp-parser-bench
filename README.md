@@ -23,12 +23,12 @@ downloaded from [korea.kr](https://www.korea.kr). Scores in %.
 |---|---|---|---|---|---|
 | [unhwp](https://github.com/iyulab/unhwp) 0.24.2 | **100.0** | **100.0** | 96.9 | **98.0** | **3** |
 | [kordoc](https://github.com/chrisryugj/kordoc) 4.25.41 | **100.0** | **100.0** | 90.5 | 84.0 | 321 |
-| [hwpx2md](https://pypi.org/project/hwpx2md/) 0.1.0 | 96.4 | 98.9 | **99.0** | 93.6 | 11 |
-| [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 96.4 | 98.9 | **99.0** | 93.6 | 13 |
+| [hwpx2md](https://pypi.org/project/hwpx2md/) 0.1.0 | 96.5 | 98.9 | **99.0** | 93.6 | 11 |
+| [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 96.5 | 98.9 | **99.0** | 93.6 | 13 |
 | [pyhwpxlib](https://pypi.org/project/pyhwpxlib/) 0.18.3 (HTML) | 99.9 | **100.0** | 75.1 | 50.5 | 103 |
 | [xberg](https://github.com/xberg-io/xberg) 1.5.5 | **100.0** | **100.0** | 72.3 | 49.5 | 6 |
 | [pyhwp2md](https://pypi.org/project/pyhwp2md/) 0.1.3 | 99.2 | 98.9 | 71.5 | 47.5 | 10 |
-| [airun-hwp](https://pypi.org/project/airun-hwp/) 0.3.1 | 96.4 | 98.9 | 71.5 | 47.5 | 81 |
+| [airun-hwp](https://pypi.org/project/airun-hwp/) 0.3.1 | 96.5 | 98.9 | 71.5 | 47.5 | 81 |
 
 **HWP 5.0** (reference: the preview text Hancom Office stores in every HWP file)
 
@@ -73,7 +73,7 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
   Shift+Enter inside a paragraph is `<hp:t>first line<hp:lineBreak/>second
   line</hp:t>`. hwpx2md, openhanji and airun-hwp keep only the text before
   the first `<hp:lineBreak/>`, which held their text score on real press
-  releases to 96.4%: lists like "붙임 1. … 2. … 3. …" lose every item after the
+  releases to 96.5%: lists like "붙임 1. … 2. … 3. …" lose every item after the
   first, and figures such as "평균 39.6℃" disappear from sentences.
 - **Merged cells separate the field.** pyhwpxlib, pyhwp2md and airun-hwp
   ignore `colSpan`/`rowSpan`, so a two-level header like
@@ -117,7 +117,9 @@ All text comparisons remove whitespace, Markdown/HTML markup, bullet glyphs
 (□ ○ ◦ ․ -) and symbol-font characters from both sides, so formatting choices
 never cost points; only missing, garbled or misplaced content does. Markdown
 images are dropped (a parser may place one mid-sentence where the picture is
-anchored), links count as their label and autolinks as their URL.
+anchored), links count as their label and autolinks as their URL. The HWPX
+reference includes the text of text boxes and drawing captions, as paragraphs
+after the paragraph that anchors them (in a table cell, as part of the cell).
 
 | Metric | Meaning |
 |---|---|
@@ -212,7 +214,7 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 공개된 HWP/HWPX → Markdown 파서 9종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 50건(HWPX 25, HWP 25)과 정답이 있는 합성 문서 12종입니다.
 
 - **unhwp와 kordoc이 가장 무난합니다.** HWP와 HWPX를 모두 읽고, 본문 누락이 없고, 각주도 보존합니다. unhwp는 매우 빠르고(문서당 1~3ms), kordoc은 PDF·DOCX·스캔 이미지까지 처리합니다.
-- **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 96.4%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.
+- **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 96.5%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.
 - **병합 셀을 무시하는 파서(pyhwpxlib, pyhwp2md, airun-hwp)는** 2단 머리글 표에서 값이 엉뚱한 열에 붙습니다. 글자는 다 남아 있어도 LLM은 잘못된 숫자를 잘못된 연도와 짝지어 읽게 됩니다.
 - **실제 표에서 칸을 가장 정확히 놓는 것은 hwpx2md와 openhanji(셀 99.0%)이고, 표 전체가 정답과 똑같은 비율은 unhwp가 가장 높습니다(98.0%).** hwpx2md와 openhanji에는 위의 줄바꿈 문제가 있습니다.
 
