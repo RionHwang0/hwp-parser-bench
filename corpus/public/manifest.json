@@ -1,7 +1,7 @@
 {
  "source": "https://www.korea.kr",
  "license": "Korea Open Government License (KOGL); see each source page",
- "collected": "2026-12-04",
+ "collected": "2026-12-04, 2026-12-05",
  "documents": [
   {
    "file": "156792385_000.hwpx",
@@ -502,6 +502,1486 @@
    "url": "https://www.korea.kr/common/download.do?fileId=198430507&tblKey=GMN",
    "sha256": "ed6037cf4041d84c41e389c620a13cd846a885251bc0659cedb10627c3f9fdd6",
    "bytes": 181760
+  },
+  {
+   "file": "156791128_050.hwpx",
+   "format": "hwpx",
+   "news_id": "156791128",
+   "title": "건설기계&middot;장비사고 예방, 전국 8개 권역 릴레이 세미나 마무리 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_보도자료_&#039;26년 건설기계 사고 예방 릴레이 세미나.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597854&tblKey=GMN",
+   "sha256": "e842af6a2b0681d0a809de9b7ee3663e59c2373d93188d6e4934cda2cc58d26e",
+   "bytes": 119116
+  },
+  {
+   "file": "156791130_051.hwpx",
+   "format": "hwpx",
+   "news_id": "156791130",
+   "title": "인공지능 시대 연구개발 경쟁력의 핵심, '국가연구데이터' 생태계 기반 마련 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 즉시 (보도) 인공지능 시대 연구개발 경쟁력의 핵심, ‘국가연구데이터’ 생태계 기반 마련 (1).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597855&tblKey=GMN",
+   "sha256": "47b37d96ea1a206c49b84cfa2efae0a3c6e8084b6af21b59269b6458dcc0bd9c",
+   "bytes": 687232
+  },
+  {
+   "file": "156791131_052.hwpx",
+   "format": "hwpx",
+   "news_id": "156791131",
+   "title": "조달청 시설공사 주간(&#39;26.11.30.~&#39;26.12.4.)입찰 동향 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_(보도자료)_시설공사 주간 입찰동향.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597860&tblKey=GMN",
+   "sha256": "7fff8beb391ef705aff7712dee27f5edbc9499143ed66878e784290813ab5399",
+   "bytes": 265320
+  },
+  {
+   "file": "156791132_053.hwpx",
+   "format": "hwpx",
+   "news_id": "156791132",
+   "title": "조달청, 12월 대형사업 총 182건, 3조 2,259억 원 상당 입찰 예정 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_(보도자료)_12월 대형사업 입찰동향.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597862&tblKey=GMN",
+   "sha256": "bab400381c32785753919b9bdf05c6df09647b5ba79140913c127cdbac69e4dc",
+   "bytes": 292079
+  },
+  {
+   "file": "156791133_054.hwpx",
+   "format": "hwpx",
+   "news_id": "156791133",
+   "title": "조달청, 스마트건설기술 활성화로 공공공사 디지털 전환 가속화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (보도자료)_조달청 스마트건설기술 활성화로 공공공사 디지털 전환 가속화.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597864&tblKey=GMN",
+   "sha256": "ef2e1186bb8804997d87197fe7c9385edb0b498dca4947e5063ce7686cea234e",
+   "bytes": 218972
+  },
+  {
+   "file": "156791134_055.hwpx",
+   "format": "hwpx",
+   "news_id": "156791134",
+   "title": "'국가유산 보호'로 사회에 공헌한 기업들의 한 해 성과 공유 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "1127 ‘국가유산 보호’로 사회에 공헌한 기업들의 한 해 성과 공유(본문).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597866&tblKey=GMN",
+   "sha256": "cc6e04c9cb96d12357f604a3d5a8152bb40be6b8e21b79a507ece8c29245dbf1",
+   "bytes": 187677
+  },
+  {
+   "file": "156791136_056.hwpx",
+   "format": "hwpx",
+   "news_id": "156791136",
+   "title": "법무부, 중국 시안(西安)&middot;선전(深圳)에서 '현장 밀착형' 법률지원 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(보도자료) 법무부， 중국 시안(西安)‧선전(深圳)에서 현장 밀착형 법률지원 (배포즉시보도).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597899&tblKey=GMN",
+   "sha256": "223d74b289a108c679fe3183e013e3bcbef785761b347b456ec22b3198aea0e5",
+   "bytes": 3718092
+  },
+  {
+   "file": "156791138_057.hwpx",
+   "format": "hwpx",
+   "news_id": "156791138",
+   "title": "2026년 안중근의사 유해찾기 국제학술대회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 보도자료(2026년 안중근의사 유해찾기 국제학술대회 개최)최최종.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598182&tblKey=GMN",
+   "sha256": "ca01591e43b2fc587e9f0d697e5fc80ef41404065f4d6c3d91c1bc45e6698a81",
+   "bytes": 13778648
+  },
+  {
+   "file": "156791139_058.hwpx",
+   "format": "hwpx",
+   "news_id": "156791139",
+   "title": "보훈부， SKT와 히어로즈 패밀리에 특별한 하루 AI영상 헌정 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 보도자료(보훈부， SKT와 히어로즈 패밀리에 특별한 하루 AI영상 헌정)최종.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597882&tblKey=GMN",
+   "sha256": "6f77e53a2014ac6da7a5002df0f0ade4d1419a9e196e509f8c57d6479e775d06",
+   "bytes": 2161897
+  },
+  {
+   "file": "156791140_059.hwpx",
+   "format": "hwpx",
+   "news_id": "156791140",
+   "title": "모두의 성장으로 대전환을 위해 전 부처 역량 결집- 「양극화 대응 TF」 지역간 격차완화반 2차 회의 개최 - - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127(석간) 양극화 대응 TF 지역격차 완화반 2차 회의 개최(국토정책과).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597884&tblKey=GMN",
+   "sha256": "327a17c249b36f306ebc250e042e702c051da9bbf4c9185856508713904b9ecf",
+   "bytes": 304204
+  },
+  {
+   "file": "156791142_060.hwpx",
+   "format": "hwpx",
+   "news_id": "156791142",
+   "title": "산림청, 범정부 적극행정 우수사례 경진대회에서 최우수상(국무총리상) 수상 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)_보도자료-적극행정_우수사례_경진대회_수상.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597936&tblKey=GMN",
+   "sha256": "92b3b0196c61b0debb3f7e1d612bdfad4f3a1b13424c5d35da790f6be7724c0d",
+   "bytes": 232252
+  },
+  {
+   "file": "156791145_061.hwpx",
+   "format": "hwpx",
+   "news_id": "156791145",
+   "title": "극한 환경 재현한 민간 최대 규모 '드론 비행시험평가 기반' 구축 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128(조간) 극한 환경 재현한 민간 최대 규모 &#039;드론 비행시험평가 기반&#039; 구축.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597905&tblKey=GMN",
+   "sha256": "705dbbe28ccfff1b14a450badfec7dc7e38e650e28100795bef73c3a9e9ac172",
+   "bytes": 804813
+  },
+  {
+   "file": "156791146_062.hwpx",
+   "format": "hwpx",
+   "news_id": "156791146",
+   "title": "K-관세행정시스템, 중남미 수출 교두보 확보... 과테말라 전자통관시스템(유니패스) 개통 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 K-관세행정시스템, 중남미 수출 교두보 확보... 과테말라 전자통관시스템(유니패스) 개통.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598020&tblKey=GMN",
+   "sha256": "fd6fe242886dd88141db50c2bfc6507ec249819c30bb216f6ce26f68dc9bf658",
+   "bytes": 97047
+  },
+  {
+   "file": "156791148_063.hwpx",
+   "format": "hwpx",
+   "news_id": "156791148",
+   "title": "올해 현장 곳곳 누빈 '지방세입 체납관리단', 성공적 안착 넘어 더 큰 도약 나선다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (석간) 올해 현장 곳곳 누빈 ‘지방세입 체납관리단’ 성공적 안착 넘어 더 큰 도약 나선다(지방세정책과).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597915&tblKey=GMN",
+   "sha256": "66efdbc82b0a1b662a882f667478808053f1567bfe326e2bd7a46e0e92a02a09",
+   "bytes": 293396
+  },
+  {
+   "file": "156791150_064.hwpx",
+   "format": "hwpx",
+   "news_id": "156791150",
+   "title": "모두의 성장으로 대전환을 위해 전 부처 역량 결집 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (석간) 모두의 성장으로 대전환을 위해 전 부처 역량 결집(지역경제과).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597919&tblKey=GMN",
+   "sha256": "fda6a00543a74281ae775d7cea360f22aeb6884e245e7129c61e29928b84b225",
+   "bytes": 125673
+  },
+  {
+   "file": "156791152_065.hwpx",
+   "format": "hwpx",
+   "news_id": "156791152",
+   "title": "&quot;사회연대경제가 일상으로&quot; 제8회 대한민국 사회연대경제박람회 개막 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (석간) “사회연대경제가 일상으로” 제8회 대한민국 사회연대경제박람회 개막(사회연대경제제도과).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597925&tblKey=GMN",
+   "sha256": "ebbb265f742a9674d720f6e455865210283fa001c63f718ba7b6b5be2243dd3a",
+   "bytes": 1819098
+  },
+  {
+   "file": "156791154_066.hwpx",
+   "format": "hwpx",
+   "news_id": "156791154",
+   "title": "통일부 국회와 「북한자료 공개 확대 그 이후 정책토론회」 공동개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (통일부 보도자료) 통일부 국회와 「북한자료 공개 확대 그 이후 정책토론회」 공동개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597982&tblKey=GMN",
+   "sha256": "6a4dad7452d2d5f9f62b9d4ee903c1412dea7c775300e317183a5b19b9a6da6c",
+   "bytes": 603630
+  },
+  {
+   "file": "156791156_067.hwpx",
+   "format": "hwpx",
+   "news_id": "156791156",
+   "title": "산림청, 겨울 앞두고 산림 주변 화목보일러 안전 살펴 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)보도자료-동절기_이전_산림인접지역_화목보일러_점검.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597992&tblKey=GMN",
+   "sha256": "a0aa69de08f6e5d253c1c26bd073dbeefe4180d65d1b141042cad2f33cd2fbcd",
+   "bytes": 117889
+  },
+  {
+   "file": "156791158_068.hwpx",
+   "format": "hwpx",
+   "news_id": "156791158",
+   "title": "&quot;신체 닿기 전 '뚝' 멈추는 체인톱… 산림 현장의 고민,  '국민안전 발명품'으로 재탄생!&quot; - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)보도자료-“신체_닿기_전_‘뚝’_멈추는_체인톱…_산림_현장의_고민__‘국민안전_발명품’으로_재탄생!”.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598008&tblKey=GMN",
+   "sha256": "21f0d82b0b68493897c7f1bee04def04062df6099fc6910dbc0afdf0ece92e18",
+   "bytes": 5005965
+  },
+  {
+   "file": "156791159_069.hwpx",
+   "format": "hwpx",
+   "news_id": "156791159",
+   "title": "공공정책급여로 필수진료체계 유지하고, 지역 가산분 본인부담 면제로 의료비 부담 완화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[보도참고자료] 공공정책급여로 필수진료체계 유지하고, 지역 가산분 본인부담 면제로 의료비 부담 완화.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598224&tblKey=GMN",
+   "sha256": "8644c900c759a847636357c9b842e8497f75c1767cf1981b766a4ded3377e629",
+   "bytes": 264278
+  },
+  {
+   "file": "156791159_070.hwpx",
+   "format": "hwpx",
+   "news_id": "156791159",
+   "title": "공공정책급여로 필수진료체계 유지하고, 지역 가산분 본인부담 면제로 의료비 부담 완화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(별첨1) 국민건강보험법 시행령 일부개정령안.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598226&tblKey=GMN",
+   "sha256": "cc31a3d4038b7d82ab24de845a3c25fcba770f05400e2ef230d018778f701a98",
+   "bytes": 66567
+  },
+  {
+   "file": "156791159_071.hwpx",
+   "format": "hwpx",
+   "news_id": "156791159",
+   "title": "공공정책급여로 필수진료체계 유지하고, 지역 가산분 본인부담 면제로 의료비 부담 완화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(별첨2) 국민건강보험법 시행규칙 일부개정령안.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598228&tblKey=GMN",
+   "sha256": "2e665afca2a029db3ff93708cc5506e21aac690ed4c801c16aa813ba581e79b6",
+   "bytes": 177713
+  },
+  {
+   "file": "156791160_072.hwpx",
+   "format": "hwpx",
+   "news_id": "156791160",
+   "title": "추위 깊어져도 보호 빈틈 없도록 복지부&middot;시도가 함께 메웁니다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[보도참고자료] 추위 깊어져도 보호 빈틈 없도록 복지부 시도가 함께 메웁니다.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598230&tblKey=GMN",
+   "sha256": "a5e734ff371903c64508164391011fa970eb3d0cb8c45d48bf601f85f58f9442",
+   "bytes": 178304
+  },
+  {
+   "file": "156791162_073.hwpx",
+   "format": "hwpx",
+   "news_id": "156791162",
+   "title": "새만금개발청, 새만금 관광분야 개발 방향 전문가 의견 수렴 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 새만금개발청 새만금 관광분야 개발 방향 전문가 의견 수렴.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598011&tblKey=GMN",
+   "sha256": "14940d1bc026b9f2e594d83a5e597423aefec5a3fb2eb706ff584c4174f2ff75",
+   "bytes": 254392
+  },
+  {
+   "file": "156791166_074.hwpx",
+   "format": "hwpx",
+   "news_id": "156791166",
+   "title": "전체 유료방송 103,974 가입자 감소, 인터넷멀티미디어방송 100,241 가입자 증가 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (보도자료) 전체 유료방송 103,974 가입자 감소, 인터넷멀티미디어방송 100,241 가입자 증가.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598092&tblKey=GMN",
+   "sha256": "2d4726e305d8f1fe2eca7ccfba79bf4128eaa083a65b8ec7f7a9a8f0b042d461",
+   "bytes": 248941
+  },
+  {
+   "file": "156791170_075.hwpx",
+   "format": "hwpx",
+   "news_id": "156791170",
+   "title": "산림청, 소나무재선충병 대응 국제심포지엄 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)보도자료-산림청__소나무재선충병_대응_국제심포지엄_개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598079&tblKey=GMN",
+   "sha256": "dca8ed74401a22e4edadef156ec41e91d7e2c6c8a6894b24daea73295a462c57",
+   "bytes": 192316
+  },
+  {
+   "file": "156791170_076.hwpx",
+   "format": "hwpx",
+   "news_id": "156791170",
+   "title": "산림청, 소나무재선충병 대응 국제심포지엄 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)영문보도자료-산림청__소나무재선충병_대응_국제심포지엄_개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598082&tblKey=GMN",
+   "sha256": "d517148bd956e33398895f6adcadfcd3f3acd139e12c061a6bb0ca6bd95d5767",
+   "bytes": 181456
+  },
+  {
+   "file": "156791171_077.hwpx",
+   "format": "hwpx",
+   "news_id": "156791171",
+   "title": "뉴스페이스 펀드 운용사와 민간투자 활성화 방안 논의 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128(조간) 뉴스페이스 펀드 운용사와 민간투자 활성화 방안 논의.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598099&tblKey=GMN",
+   "sha256": "061e565e9c52dc50313c7ff417e71d590f0fea77c19821dd389717dd3d3b8324",
+   "bytes": 151129
+  },
+  {
+   "file": "156791172_078.hwpx",
+   "format": "hwpx",
+   "news_id": "156791172",
+   "title": "근로복지공단, 일하는 부모와 함께한 보육 30년 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_보도자료_보육사업 30주년 기념식 개최(근로복지공단).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598107&tblKey=GMN",
+   "sha256": "e9d334bcf3f3ff95032d705d9b4f8ba43e702740e08ee9a8cf33bbe814ff9ff2",
+   "bytes": 109496
+  },
+  {
+   "file": "156791175_079.hwpx",
+   "format": "hwpx",
+   "news_id": "156791175",
+   "title": "대한민국, 국제전기통신연합 전권회의에서 디지털 의제 주도 및 세계적 지도력 강화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128 조간 (보도) 대한민국, ITU 전권회의에서 디지털 의제 주도 및 글로벌 리더십 강화 (1).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598109&tblKey=GMN",
+   "sha256": "6d630d10043212358dc323775434ad86a88b46e50a5fe4d6e8333828021082a7",
+   "bytes": 146825
+  },
+  {
+   "file": "156791178_080.hwpx",
+   "format": "hwpx",
+   "news_id": "156791178",
+   "title": "&quot;인공지능 전환 대응, 핵심 인재 역량&middot;전략 개발해야&quot; - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (인재정보담당관) “인공지능 전환 대응, 핵심 인재 역량·전략 개발해야”.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598117&tblKey=GMN",
+   "sha256": "a0388afa240276182b3a52eade0b0c100543896c7fe0dcacd05632e5bedf1363",
+   "bytes": 1170097
+  },
+  {
+   "file": "156791179_081.hwpx",
+   "format": "hwpx",
+   "news_id": "156791179",
+   "title": "학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[교육부 11-28(토) 조간보도자료] 학교에서 시작된 인공지능(AI) 교육의 변화 전국으로 확산한다.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198599458&tblKey=GMN",
+   "sha256": "6e05f433a836be02f34740eed082a5e5758a626a90361e72468bc4aa77fcbf42",
+   "bytes": 150907
+  },
+  {
+   "file": "156791179_082.hwpx",
+   "format": "hwpx",
+   "news_id": "156791179",
+   "title": "학교에서 시작된 인공지능(AI) 교육의 변화, 전국으로 확산한다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[별첨] 공모전 수상 우수 운영사례 (10건).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198599459&tblKey=GMN",
+   "sha256": "9264f377495dd9e4e58fcad656cd06232fb8576b5664565006fb9ac45c6e7937",
+   "bytes": 12529084
+  },
+  {
+   "file": "156791180_083.hwpx",
+   "format": "hwpx",
+   "news_id": "156791180",
+   "title": "2026년 K-라이스벨트 성과공유회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(국제농식품협력관-국제협력총괄과) 2026년 K-라이스벨트 성과공유회 개최(11. 27. 13시부터).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598124&tblKey=GMN",
+   "sha256": "84a5700795e373c2190817a5391ef1ff59d10114578e23007f9fade439c74dc9",
+   "bytes": 719115
+  },
+  {
+   "file": "156791181_084.hwpx",
+   "format": "hwpx",
+   "news_id": "156791181",
+   "title": "농식품부 장관, 청년 농업인 협업경영 현장 찾아 경영모델 다양화 방안 논의 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(농업정책관-청년농육성정책팀) 농식품부 장관 청년 농업인 협업경영 현장 찾아 경영모델 다양화 방안 논의(11. 27. 13시부터).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598126&tblKey=GMN",
+   "sha256": "5b20a024662bcbfcf204f54f13381ef99f7b6160a5ca6df0e635abfcc8f1bba0",
+   "bytes": 248402
+  },
+  {
+   "file": "156791183_085.hwpx",
+   "format": "hwpx",
+   "news_id": "156791183",
+   "title": "인공지능 활용 능력과 현장 대응력 갖춘지역 문제 해결사 389명이 간다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128 (13시) 인공지능 활용 능력과 현장 대응력 갖춘지역 문제 해결사 389명이 간다(지방자치인재개발원 정책리더양성과)(최종).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598129&tblKey=GMN",
+   "sha256": "5687b0b9c576f2bd8fb21fe5f982ab3bd7d952233233ff7c16d8508a1b4f62e9",
+   "bytes": 181643
+  },
+  {
+   "file": "156791184_086.hwpx",
+   "format": "hwpx",
+   "news_id": "156791184",
+   "title": "딥페이크&middot;온라인 폭력 등 AI 시대 아동 위기, '아동의 시선'으로 해법 찾는다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[보도참고자료] 딥페이크·온라인 폭력 등 AI 시대 아동 위기, ‘아동의 시선’으로 해법 찾는다.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598131&tblKey=GMN",
+   "sha256": "b17df3ee7c95fe11076bccff11f6abc42a038642eced6a5a4de3f19a921bf4bb",
+   "bytes": 3520343
+  },
+  {
+   "file": "156791185_087.hwpx",
+   "format": "hwpx",
+   "news_id": "156791185",
+   "title": "개인정보위, 유출 긴급대응 및 점검지원 체계 가동 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[261127 11시보도] 유출 긴급대응 및 점검지원 체계 가동(혁신기획담당관).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598133&tblKey=GMN",
+   "sha256": "0a533c98a0c674b702cc787b0d5d7a677f0c022e4167024bbfdc9f6724d0b3a6",
+   "bytes": 1290478
+  },
+  {
+   "file": "156791186_088.hwpx",
+   "format": "hwpx",
+   "news_id": "156791186",
+   "title": "국방홍보원-MBN, 국민과 군을 잇는 미디어 협력 강화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 [국방홍보원 보도자료] 국방홍보원-MBN 업무협약 체결_게시.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598135&tblKey=GMN",
+   "sha256": "7aab253c76e911f2e51ea99546ac3f5b02a76f746c8ac1e929f39f9e05462019",
+   "bytes": 231214
+  },
+  {
+   "file": "156791187_089.hwpx",
+   "format": "hwpx",
+   "news_id": "156791187",
+   "title": "국방부, 국군사관학교 창설 관련  육&middot;해&middot;공군 사관생도 설문조사 결과 공개 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 [국방부 보도자료] 국방부, 국군사관학교 창설 관련 생도 설문조사 공개_게시.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598137&tblKey=GMN",
+   "sha256": "df2daa3c8f8888fc44dc6be5e28b64db4c59220b1c5c42dd97a0a8433bba7138",
+   "bytes": 259399
+  },
+  {
+   "file": "156791188_090.hwpx",
+   "format": "hwpx",
+   "news_id": "156791188",
+   "title": "산업부 장관, 베트남 중앙정책전략위원장 만나 첨단산업&middot;원전&middot;공급망 등  전략적 경제 협력 논의 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "1126(27석간, 27일(금) 10시45분엠바고)아주통상과, 산업부 장관, 베트남 중앙정책전략위원장 만나 첨단산업·원전·공급망 등 전략적 경제 협력 논의.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598144&tblKey=GMN",
+   "sha256": "d8b521123a502934c9ab62c46632c797ea71a5440b13f18eaef0819b7f689c25",
+   "bytes": 261554
+  },
+  {
+   "file": "156791189_091.hwpx",
+   "format": "hwpx",
+   "news_id": "156791189",
+   "title": "K-바이오 혁신을 이끄는 산업인 한 자리에 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "1127(28조간)인공지능바이오융합산업과, K-바이오 혁신을 이끄는 산업인 한 자리에.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598163&tblKey=GMN",
+   "sha256": "20da521a3ec0486ae052a2ab65ba97aeee63fe6c3efc631843b2972d6a511c18",
+   "bytes": 685589
+  },
+  {
+   "file": "156791191_092.hwpx",
+   "format": "hwpx",
+   "news_id": "156791191",
+   "title": "산림청, 소나무재선충병 현장 중심의 방제 실행력 높인다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261127)보도자료-국가방제대응단_상황관리_6차_회의_개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598172&tblKey=GMN",
+   "sha256": "41d6bf601784d439dbb838c5318d211be0daf00824d231203ed8975858986085",
+   "bytes": 124534
+  },
+  {
+   "file": "156791192_093.hwpx",
+   "format": "hwpx",
+   "news_id": "156791192",
+   "title": "한반도 물길에서 찾는 평화&middot;상생의 해법 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "한반도 물길에서 찾는 평화·상생의 해법(보도자료)(국가물관리 11.27).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598234&tblKey=GMN",
+   "sha256": "daab4a430b41699f67104f0735420b87c728b31944a0f57dc16c5a99a56b3c07",
+   "bytes": 725672
+  },
+  {
+   "file": "156791193_094.hwpx",
+   "format": "hwpx",
+   "news_id": "156791193",
+   "title": "[보도참고] 식약처, 무균의약품 GMP 이행지원 가이드라인 2종 제정 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26.11.27.(금) 보도참고자료] 식약처, 무균의약품 GMP 이행지원 가이드라인 2종 제정.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598175&tblKey=GMN",
+   "sha256": "95913d9121660a6a9ee59bada69e483ab7fc95826e0d47a03c518335057ee0d2",
+   "bytes": 190736
+  },
+  {
+   "file": "156791194_095.hwpx",
+   "format": "hwpx",
+   "news_id": "156791194",
+   "title": "병역처분은 공정하게, 부정한 병멱면탈은 끝까지 확인합니다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "20261127(최종배포) 병역처분은 공정하게, 부정한 병멱면탈은 끝까지 확인합니다.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598200&tblKey=GMN",
+   "sha256": "e234129b3d46e7d1eae2c83f7edef1c8685ded251497e3a051549ecf3a42881c",
+   "bytes": 429434
+  },
+  {
+   "file": "156791196_096.hwpx",
+   "format": "hwpx",
+   "news_id": "156791196",
+   "title": "함께 쓰는 연구 장비, 함께 여는 연구개발 미래 공동활용 우수성과 한자리에 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128 조간 (보도) 함께 쓰는 연구장비, 함께 여는 R&amp;D 미래 공동활용 우수성과 한자리에.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598184&tblKey=GMN",
+   "sha256": "47a8d496eaa0dcdca0ad7a4a70dc4c3c97c2fcfb8660c212647bce51ca24eb88",
+   "bytes": 681327
+  },
+  {
+   "file": "156791199_097.hwpx",
+   "format": "hwpx",
+   "news_id": "156791199",
+   "title": "산림청-지방정부, 산림분야 NDC 실행력 강화에 뜻 모아 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261127)보도자료-산림청-지방정부__산림분야_NDC_실행력_강화에_뜻_모아.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598212&tblKey=GMN",
+   "sha256": "0a470addaedabce3b32dfa4aa1681dddedd7a4b06526f46dc12aa9fa8d9e229c",
+   "bytes": 119815
+  },
+  {
+   "file": "156791201_098.hwpx",
+   "format": "hwpx",
+   "news_id": "156791201",
+   "title": "병무청, 한국생명존중희망재단과 협력으로 청년 병역의무자 정신건강 지원 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "20261127(최종배포)병무청, 한국생명존중희망재단과 협력으로 청년 병역의무자 정신건강 지원.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598214&tblKey=GMN",
+   "sha256": "8e41ee2bfb76555f3f628f9308c3c4c3ca2bc2c25fafbe9d9382e0dcd7c0bc9c",
+   "bytes": 393108
+  },
+  {
+   "file": "156791202_099.hwpx",
+   "format": "hwpx",
+   "news_id": "156791202",
+   "title": "(참고) 국가자격시험 부정행위 방지대책, 시험 전&middot;중&middot;후 단계별로 빈틈없이 점검 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_보도참고_국가자격제도 종합점검 및 대책수립 TF 2차 회의.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598237&tblKey=GMN",
+   "sha256": "c479583551c7388bf762fd045320d1ebccbaf19b70377496b21146b036cc613c",
+   "bytes": 109840
+  },
+  {
+   "file": "156791203_100.hwpx",
+   "format": "hwpx",
+   "news_id": "156791203",
+   "title": "시장상황점검회의 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (보도자료) 시장상황점검회의ff.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598223&tblKey=GMN",
+   "sha256": "342fb5bf8a69cbda5c44273ab0bbde9e162fd7edbd9644d4c83e62343f3862dd",
+   "bytes": 236091
+  },
+  {
+   "file": "156791205_101.hwpx",
+   "format": "hwpx",
+   "news_id": "156791205",
+   "title": "국립신시도자연휴양림, 전북대학교와 함께 해안 정화활동 실시 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261127)국립자연휴양림 보도자료-국립신시도자연휴양림, 전북대학교와 함께 해안 정화뢀동 실시.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598274&tblKey=GMN",
+   "sha256": "69094e2a092a1bd7070dbe82e9c877c23ca5c6615f894388d5a234d712c1cf75",
+   "bytes": 234401
+  },
+  {
+   "file": "156791206_102.hwpx",
+   "format": "hwpx",
+   "news_id": "156791206",
+   "title": "공정위&middot;조정원, 상생협력 모범사례 및 하도급대금 연동 우수사례 발표회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127(참고)공정위-조정원, 상생협력 모범사례 및 하도급대금 연동 우수사례 발표회 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598321&tblKey=GMN",
+   "sha256": "fab80bf2f9db43bdd9fa3261b23157be27bc562ef73bfd4e79296844e9e25e23",
+   "bytes": 213403
+  },
+  {
+   "file": "156791206_103.hwpx",
+   "format": "hwpx",
+   "news_id": "156791206",
+   "title": "공정위&middot;조정원, 상생협력 모범사례 및 하도급대금 연동 우수사례 발표회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(붙임3)조정원장 축사.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598324&tblKey=GMN",
+   "sha256": "8b2158d99c5f15b7526ab5748c382ffd54b78c656ef5fa69cb86f7b4c7bfb64a",
+   "bytes": 47383
+  },
+  {
+   "file": "156791207_104.hwpx",
+   "format": "hwpx",
+   "news_id": "156791207",
+   "title": "공정거래위원회-한국공정거래조정원-한국규제학회 공동 학술대회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127(참고) 공정위-조정원-한국규제학회 공동 학술대회 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598259&tblKey=GMN",
+   "sha256": "f3096f661a5cc43bf7b71558d085c62480b323391714ec1a116a44461b806def",
+   "bytes": 249527
+  },
+  {
+   "file": "156791208_105.hwpx",
+   "format": "hwpx",
+   "news_id": "156791208",
+   "title": "국군사관학교창설추진단 신설 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261130 [국방부 보도자료] 국군사관학교창설추진단 신설_게시.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598261&tblKey=GMN",
+   "sha256": "1afecb6a50d1afb5d3dbca12a44b19d06b7650a6be0f7ac6488e505a14f90b15",
+   "bytes": 115601
+  },
+  {
+   "file": "156791209_106.hwpx",
+   "format": "hwpx",
+   "news_id": "156791209",
+   "title": "신속하고 정확한 국민안전 긴급구조를 위한 민관협의체 구성 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 (보도자료) 긴급구조 위치정보 품질 향상을 위한 민관협의체 구성.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598326&tblKey=GMN",
+   "sha256": "9b9f8f23db6b5562bed6eea07bbbe104aacbe0a3e4db3c67f0d5d1ad1017cf24",
+   "bytes": 297383
+  },
+  {
+   "file": "156791211_107.hwpx",
+   "format": "hwpx",
+   "news_id": "156791211",
+   "title": "제8회 국방사업관리사  국가자격검정 결과 발표 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 [방사청 보도자료] 제8회 국방사업관리사 국가자격검정 결과 발표.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598352&tblKey=GMN",
+   "sha256": "332cdf342bf7be876e48d9838827170ac92e17183436af52744681a97a068c88",
+   "bytes": 225671
+  },
+  {
+   "file": "156791212_108.hwpx",
+   "format": "hwpx",
+   "news_id": "156791212",
+   "title": "[국과연] 국방과학연구소, 대한민국 내부통제경영대상에서 '대상' 수상 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 [국과연 보도자료] 2026 대한민국 내부통제경영대상에서 &#039;대상&#039; 수상.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598333&tblKey=GMN",
+   "sha256": "b3df79baad2375e4aa6a10b6a82af87e2fc82ffd6ad2944a5f531746ff51f440",
+   "bytes": 917615
+  },
+  {
+   "file": "156791213_109.hwpx",
+   "format": "hwpx",
+   "news_id": "156791213",
+   "title": "[부처합동] 정부, 국가필수의약품 안정공급 강화 위해 민&middot;관 협력 체계구축 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(부처합동) [26.11.27.(금) 보도자료] 정부, 국가필수의약품 안정공급 강화 위해 민·관 협력 체계구축.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598277&tblKey=GMN",
+   "sha256": "923887d023fb6022a195d91c1a856f7a17e76cec74391969dd62d03d10a600b0",
+   "bytes": 176692
+  },
+  {
+   "file": "156791214_110.hwpx",
+   "format": "hwpx",
+   "news_id": "156791214",
+   "title": "정부, 국가필수의약품 안정공급 강화 위해 민&middot;관 협력 체계 구축 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[11.27.금 15시 이후] 정부, 국가필수의약품 안정공급 강화 위해 민·관 협력 체계구축.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198600080&tblKey=GMN",
+   "sha256": "e7193df60ce3362cb970e76d1399ddbe0102b40ba5650036f481f76f8c31e960",
+   "bytes": 173867
+  },
+  {
+   "file": "156791215_111.hwpx",
+   "format": "hwpx",
+   "news_id": "156791215",
+   "title": "「물로 여는 평화 한반도 상생협력 대토론회」 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261126 (합동 보도자료) 「물로 여는 평화 한반도 상생협력 대토론회」 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598356&tblKey=GMN",
+   "sha256": "d4de722e24241daf14937ee3a61832761d02fdd1d3b893b298ec8d2f0af05d23",
+   "bytes": 726156
+  },
+  {
+   "file": "156791216_112.hwpx",
+   "format": "hwpx",
+   "news_id": "156791216",
+   "title": "국민이 체감하고 제안하는 인공지능(AI) 고용서비스 발굴,  「고용24 국민참여 인공지능(AI) 고용서비스 발굴 온라인 해커톤」 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_보도자료_고용24 국민참여 AI고용서비스 발굴 온라인 해커톤 개최(한국고용정보원).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598298&tblKey=GMN",
+   "sha256": "ff118e16c427f821784468fc176e35c7fae3d9ed6f7b84bef23bedb0e6c00b0e",
+   "bytes": 112746
+  },
+  {
+   "file": "156791220_113.hwpx",
+   "format": "hwpx",
+   "news_id": "156791220",
+   "title": "퇴원환자 77.2% 재활 위해 지역사회 연계, 국립재활원, 사후관리 지원사업 결과 공유 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[보도참고자료] 퇴원환자 77.2% 재활 위해 지역사회 연계, 국립재활원, 사후관리 지원사업 결과 공유.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198600082&tblKey=GMN",
+   "sha256": "626c661152030197c6136e3eb3ba5ec16cfc041753c06bc25ea9d58b40f26f02",
+   "bytes": 24854115
+  },
+  {
+   "file": "156791222_114.hwpx",
+   "format": "hwpx",
+   "news_id": "156791222",
+   "title": "행동하는 인공지능 시대, 이용자 보호 방안은? - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261112 (보도자료) “행동하는 인공지능 시대, 이용자 보호 방안은”.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598341&tblKey=GMN",
+   "sha256": "078ca738d681bee05fa1c8a8d09ee2e49f68f69b1f5942bf60f054a5c8a776de",
+   "bytes": 4383267
+  },
+  {
+   "file": "156791224_115.hwpx",
+   "format": "hwpx",
+   "news_id": "156791224",
+   "title": "원안위, 2026년 하반기 방사선안전관리자 전국 포럼 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127_2026년 하반기 방사선안전관리자 전국 포럼 개최_보도자료.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598354&tblKey=GMN",
+   "sha256": "f0da44a8b001aae75d02861ef2b9bd94af86f4b2f60265fd773e67a45fb4972c",
+   "bytes": 262069
+  },
+  {
+   "file": "156791225_116.hwpx",
+   "format": "hwpx",
+   "news_id": "156791225",
+   "title": "[장관동정] 홍지선 장관, 27일 부전~마산 복선전철 및 반송？반여지구 정책이주지 현장 방문 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127(동정)_홍지선_장관__27일_부전~마산_복선전철_및_반송·반여지구_정책이주지_현장_방문(철도투자개발과_등).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598420&tblKey=GMN",
+   "sha256": "ee48b2073688bae64d3116b4beed0bb04f72c095eab64e04a70472a5f651c3f2",
+   "bytes": 137633
+  },
+  {
+   "file": "156791226_117.hwpx",
+   "format": "hwpx",
+   "news_id": "156791226",
+   "title": "[보도참고] 알레르기 미표시 '건강기능식품' 회수 조치 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26.11.27.(금) 보도참고자료] 알레르기 미표시 ‘건강기능식품’ 회수 조치.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598397&tblKey=GMN",
+   "sha256": "41ff61d5a17fb21f95f445c262a9e44eba0674c5a2603684187e5cc993ca3070",
+   "bytes": 265695
+  },
+  {
+   "file": "156791227_118.hwpx",
+   "format": "hwpx",
+   "news_id": "156791227",
+   "title": "아이들과 함께 과일왕국에서 만나요! - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(유통소비정책관-원예경영과) 아이들과 함께 과일왕국에서 만나요!(11. 27. 16시 30분부터).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598433&tblKey=GMN",
+   "sha256": "dba12e663778818fd1843b4efa94945587c426ec778f720ef96c870380f351f4",
+   "bytes": 1320918
+  },
+  {
+   "file": "156791228_119.hwpx",
+   "format": "hwpx",
+   "news_id": "156791228",
+   "title": "농식품부 김정욱 농산업혁신정책실장,  겨울철 재해복구 및 대비상황 현장점검 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(농촌소득에너지정책관-농업재해지원팀) 농식품부 김정욱 농산업혁신정책실장 겨울철 재해복구 및 대비상황 현장점검(11. 27. 16시 30분부터).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598436&tblKey=GMN",
+   "sha256": "2847fcfaa1c961cd3800d3befcd673f786ceccd671eb58ff2aaf942d1e426a49",
+   "bytes": 232210
+  },
+  {
+   "file": "156791229_120.hwpx",
+   "format": "hwpx",
+   "news_id": "156791229",
+   "title": "맹장 수술 등 7개 질병군 포괄수가 개정으로 환자 의료비 부담 완화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[11.27.금 위원회 종료(별도 안내) 이후] 맹장 수술 등 7개 질병군 포괄수가 개정으로 환자 의료비 부담 완화.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198600084&tblKey=GMN",
+   "sha256": "04ac416f0d6066800a65925dadaa4cb08758f81f2f548250aeb5fc9786e7abaf",
+   "bytes": 129745
+  },
+  {
+   "file": "156791230_121.hwpx",
+   "format": "hwpx",
+   "news_id": "156791230",
+   "title": "지식재산처-이차전지 4대 기업, 지식재산 간담회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "390 [지식재산처] 지식재산처-이차전지 4대 기업, 지식재산 간담회 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598446&tblKey=GMN",
+   "sha256": "6cb9f61521f6a190f41bfaca18c5ad705092856bb1fb566fe6b9a081a82ab96d",
+   "bytes": 185967
+  },
+  {
+   "file": "156791231_122.hwpx",
+   "format": "hwpx",
+   "news_id": "156791231",
+   "title": "잠자는 특허 깨워 '기술 초격차' 이끈다...부산서 '지식재산(IP) 거래 장터' 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "391 [지식재산처] 잠자는 특허 깨워 ‘기술 초격차’ 이끈다...부산서 ‘지식재산(IP) 거래 장터’ 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598448&tblKey=GMN",
+   "sha256": "c19395ba2cfd310581a42a2a0399d07f3b1d8ad71ea5e69b00c1c1b02cba0af9",
+   "bytes": 879081
+  },
+  {
+   "file": "156791232_123.hwpx",
+   "format": "hwpx",
+   "news_id": "156791232",
+   "title": "연기금투자풀 출범 25주년 기념행사 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(보도자료) 연기금투자풀 25주년 기념행사 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598411&tblKey=GMN",
+   "sha256": "df08994f8d7453cb6c1eb4857ea32aba3f0738d3f9de3b4a62ed351fda1029e6",
+   "bytes": 253727
+  },
+  {
+   "file": "156791233_124.hwpx",
+   "format": "hwpx",
+   "news_id": "156791233",
+   "title": "⌜제9차 한-페루 고위정책협의회⌟ 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-988](보도자료) ⌜제9차 한-페루 고위정책협의회⌟ 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598414&tblKey=GMN",
+   "sha256": "6c5484f60e4b1a2ab4ed9aad6a6c2f7a232cb1f718b6abe78dfbfdfffefd4ca1",
+   "bytes": 226140
+  },
+  {
+   "file": "156791234_125.hwpx",
+   "format": "hwpx",
+   "news_id": "156791234",
+   "title": "김용석 대광위원장, &quot;익산역 증축, 장래 혼잡 대비하고 주민 의견 충분히 반영해야&quot; - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127(동정)_김용석_대광위원장__“익산역_증축__장래_혼잡_대비하고_주민_의견_충분히_반영해야”(철도시설안전과).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598422&tblKey=GMN",
+   "sha256": "852f611f53730d61e7334a9fa7563711a4224fe0d44eef61fa1f415ba135b851",
+   "bytes": 133096
+  },
+  {
+   "file": "156791235_126.hwpx",
+   "format": "hwpx",
+   "news_id": "156791235",
+   "title": "하반기 지식 공공외교 실무위원회  회의 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-989](보도자료) 하반기 지식 공공외교 실무위원회 회의 개최.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598424&tblKey=GMN",
+   "sha256": "4467806b697db1e71daef03b04110e1ed94591c1c36998f29f8bfbc8c2669132",
+   "bytes": 227323
+  },
+  {
+   "file": "156792428_127.hwpx",
+   "format": "hwpx",
+   "news_id": "156792428",
+   "title": "(참고) 상생과 신뢰로 여는 K-반도체 도약, 「리노공업 노사 상생협약」 체결 김영훈 장관, 창립 48년 만에 첫 단협 및 노사 상생협약 체결한 리노공업 방문 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261205_보도참고_고용노동부_장관_리노공업 노사 관계자 간담회.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198603530&tblKey=GMN",
+   "sha256": "6bb888a819d876e7ecb1c1bfbdc5206cae45daf6a2e0615b9963e496b5d3397a",
+   "bytes": 125875
+  },
+  {
+   "file": "156792430_128.hwpx",
+   "format": "hwpx",
+   "news_id": "156792430",
+   "title": "제21차 유네스코 무형유산보호협약 정부간위원회 폐막 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-1025] (공동보도자료) 제21차 유네스코 무형유산보호협약 정부간위원회 폐막.hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198603560&tblKey=GMN",
+   "sha256": "5060c02b0cb1006d859990cdbe57c6f260a5e595b6cf74fe8210bf81b23098a3",
+   "bytes": 241323
+  },
+  {
+   "file": "156792431_129.hwpx",
+   "format": "hwpx",
+   "news_id": "156792431",
+   "title": "제21차 유네스코 무형유산보호협약 정부간위원회 폐막 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "1205 제21차 유네스코 무형유산보호협약 정부간위원회 폐막(본문).hwpx",
+   "url": "https://www.korea.kr/common/download.do?fileId=198603545&tblKey=GMN",
+   "sha256": "5c75311242bdf947478a961f0ea376793e18e42fd0fbd34494a77dd1557448b0",
+   "bytes": 205120
+  },
+  {
+   "file": "156790294_130.hwp",
+   "format": "hwp",
+   "news_id": "156790294",
+   "title": "산림청, '산림분야 정상화 과제' 추진 박차 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261123)보도자료-산림청, ‘산림분야 정상화 과제’ 추진 박차.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594422&tblKey=GMN",
+   "sha256": "17d0cf25791069d826f6f59c6b6ae1c0585fe6a0d0dee58b74ca53fdd17b88ae",
+   "bytes": 102912
+  },
+  {
+   "file": "156790334_131.hwp",
+   "format": "hwp",
+   "news_id": "156790334",
+   "title": "3개월전망[26년 12월_27년 2월] 올겨울 평년보다 기온 높고, 강수량 많겠으나 기온 변동 클 가능성 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "20261123_보도자료_3개월전망(2026년 12월_2027년 2월)H.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598873&tblKey=GMN",
+   "sha256": "a524af826e2e8a2bf7537b067aaac1480b2a93f2f8895c634363c5d037feffbf",
+   "bytes": 1080320
+  },
+  {
+   "file": "156790342_132.hwp",
+   "format": "hwp",
+   "news_id": "156790342",
+   "title": "한국형 위성항법시스템(KPS), 본격 제작&middot;조립&middot;시험 절차 돌입 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261124(조간)[공동보도자료] 한국형 위성항법시스템(KPS), 본격 제작·조립·시험 절차 돌입.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594597&tblKey=GMN",
+   "sha256": "ab1157cabc1a413aa72da6ca6057486a8484f72c123c8ad9d1963f43604e02a9",
+   "bytes": 663552
+  },
+  {
+   "file": "156790343_133.hwp",
+   "format": "hwp",
+   "news_id": "156790343",
+   "title": "항공산업 인공지능(AI) 전환을 위한 심포지엄 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261124(조간) 항공산업 인공지능(AI) 전환을 위한 심포지엄 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594599&tblKey=GMN",
+   "sha256": "583c9a5a6fdc4c3548469c4cc14f349edbe2fc0386888fd24902abdcc79943b8",
+   "bytes": 615424
+  },
+  {
+   "file": "156790344_134.hwp",
+   "format": "hwp",
+   "news_id": "156790344",
+   "title": "한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261124(조간)[공동보도자료] 한반도 해양영역인식 역량 강화를 위한 초소형위성체계 활용 협력.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594601&tblKey=GMN",
+   "sha256": "977fcf51596fdf2bc1fe26ae40cd267f6f0e5755f504c1e62f2abe5ae7c6397b",
+   "bytes": 304128
+  },
+  {
+   "file": "156790347_135.hwp",
+   "format": "hwp",
+   "news_id": "156790347",
+   "title": "국가데이터처, 「정부혁신 박람회」에서 인공지능 기반 업무&middot;서비스 혁신 사례 소개 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "국가데이터처, 「정부혁신 박람회」에서 인공지능 기반 업무·서비스 혁신 사례 소개.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594607&tblKey=GMN",
+   "sha256": "5d11cce02d3886bf27409fbe4311e57229d94a71638c19dc665b9a32efaec173",
+   "bytes": 652288
+  },
+  {
+   "file": "156790368_136.hwp",
+   "format": "hwp",
+   "news_id": "156790368",
+   "title": "새만금개발청, ㈜투그린피오텍과 335억 규모 투자협약 체결 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261123 새만금개발청 투그린피오텍과 335억 규모 투자협약 체결.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594703&tblKey=GMN",
+   "sha256": "6618a60010bf9c4f625f4691d1fd73323721d4946024527876fe5b9204a8aa9d",
+   "bytes": 548864
+  },
+  {
+   "file": "156790381_137.hwp",
+   "format": "hwp",
+   "news_id": "156790381",
+   "title": "[보도자료] 청년&middot;여성&middot;비정규직 계층별위원회-정부부처 1차 공동 정책간담회 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[보도자료] 20261123_계층별위원회 최종본.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594800&tblKey=GMN",
+   "sha256": "7a355d91af7f14fb8d292e20c6040537ea70a99917877ad9d7036483f4f85a1c",
+   "bytes": 161792
+  },
+  {
+   "file": "156790404_138.hwp",
+   "format": "hwp",
+   "news_id": "156790404",
+   "title": "산림청, 산불현장에 전기차 기술을 더하다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261123)보도자료_산림청 산불현장에 전기차 기술을 더하다.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594865&tblKey=GMN",
+   "sha256": "fdcc182b70de73dea47368eeec2359a5f789f339a86f65d7acaf4cd55dfa5ad3",
+   "bytes": 207872
+  },
+  {
+   "file": "156790409_139.hwp",
+   "format": "hwp",
+   "news_id": "156790409",
+   "title": "산림청, 3-30-300 기반 녹지형평성 중심의 도시숲 정책 방향 모색 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261123)보도자료-산림청， 3-30-300 기반 녹지형평성 중심의 도시숲 정책 방향 모색.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198594919&tblKey=GMN",
+   "sha256": "415008fef050db88c7f74c204cefb4f4138401311abdb47be694f21dd5857580",
+   "bytes": 91136
+  },
+  {
+   "file": "156790468_140.hwp",
+   "format": "hwp",
+   "news_id": "156790468",
+   "title": "서부지방산림청, 유관기관 합동 영농부산물 파쇄 캠페인 실시 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "보도자료(서부지방산림청, 유관기관 합동 영농부산물 파쇄 캠페인 실시).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595126&tblKey=GMN",
+   "sha256": "ee801f1c69305461f68303827d70db91d1e7d6e5560db2d4a1f3cdbf518b91b7",
+   "bytes": 148992
+  },
+  {
+   "file": "156790478_141.hwp",
+   "format": "hwp",
+   "news_id": "156790478",
+   "title": "'지구 저궤도에서 심우주까지' 우주 광통신 워크숍 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261125(조간) &#039;지구 저궤도에서 심우주까지&#039; 우주 광통신 워크숍 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595128&tblKey=GMN",
+   "sha256": "f8d35164a3f25f83d566cc724f92c8340f6ce4ea16b619bf7611c60c7d024c79",
+   "bytes": 302080
+  },
+  {
+   "file": "156790505_142.hwp",
+   "format": "hwp",
+   "news_id": "156790505",
+   "title": "2026년 2분기(5월기준) 임금근로 일자리동향 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "2026년 2사분기 임금근로 일자리동향 보도자료_최종.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595254&tblKey=GMN",
+   "sha256": "47724b2ee4da3a641edcb5d52946b4ebb801ce7c83b85ff2146683ce5bb63277",
+   "bytes": 5325312
+  },
+  {
+   "file": "156790506_143.hwp",
+   "format": "hwp",
+   "news_id": "156790506",
+   "title": "2025 인구주택총조사 표본조사 결과 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "2025 인구주택총조사 결과(표본조사) 보도자료.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595711&tblKey=GMN",
+   "sha256": "e6e06b20c59d4ad4520bd00bd8e08c29d0d0d19bb494aeaaec75269663710711",
+   "bytes": 7075328
+  },
+  {
+   "file": "156790544_144.hwp",
+   "format": "hwp",
+   "news_id": "156790544",
+   "title": "산림청, 산불진화차 전문 운용자 양성 위해  2년 연속 軍과 맞손 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261124)보도자료-산림청，_산불진화차_전문_운용자_양성_위해_2년_연속_軍과_맞손.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595373&tblKey=GMN",
+   "sha256": "39c59117eae2e1021a81096d64eb048e638772ee0e81f3c0467223721f545dbf",
+   "bytes": 606208
+  },
+  {
+   "file": "156790556_145.hwp",
+   "format": "hwp",
+   "news_id": "156790556",
+   "title": "북부지방산림청, 유관기관 손잡고 '숲가꾸기' 현장 합동 안전보건점검 실시 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(북부지방산림청) 북부지방산림청, 유관기관 손잡고 ‘숲가꾸기’ 현장 합동 안전보건점검 실시.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595458&tblKey=GMN",
+   "sha256": "ef750cb6f8b24aaea5e242759097ea2f6274615d3d0fb13454caa0073b7fa412",
+   "bytes": 107520
+  },
+  {
+   "file": "156790562_146.hwp",
+   "format": "hwp",
+   "news_id": "156790562",
+   "title": "북부지방산림청, 소나무재선충병 확산 방지를 위해 총력 대응 대책회의 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(북부지방산림청) 북부지방산림청, 소나무재선충병 확산 방지를 위해 총력 대응 대책회의 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595516&tblKey=GMN",
+   "sha256": "61be7464a1502a312509ca606a86fd353051a29438a55929e7a225f6b40516ea",
+   "bytes": 223232
+  },
+  {
+   "file": "156790580_147.hwp",
+   "format": "hwp",
+   "news_id": "156790580",
+   "title": "2026 다자개발은행(MDB) 프로젝트 플라자 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "★(보도자료)2026 다자개발은행(MDB) 프로젝트 플라자 개최FFF.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595650&tblKey=GMN",
+   "sha256": "f3798245e12d1f00c225ce0039f70a0ac13636fd9301fa839a1979a1e492dc7f",
+   "bytes": 228864
+  },
+  {
+   "file": "156790582_148.hwp",
+   "format": "hwp",
+   "news_id": "156790582",
+   "title": "산림청, 소나무재선충병 등 산림재난 대비 보전가치 높은 사찰림 선제적 대응체계 구축 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261124)보도자료-산림청，_소나무재선충병_등_산림재난_대비_중요_사찰림_선제적_대응체계_구축.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595624&tblKey=GMN",
+   "sha256": "68071b813a02d825dfa00d1537ec51da44aa929b751eeb1e1c83993dd7fbc101",
+   "bytes": 163840
+  },
+  {
+   "file": "156790584_149.hwp",
+   "format": "hwp",
+   "news_id": "156790584",
+   "title": "2026년 국가숲길 중앙협의회 하반기 회의 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261124)_보도자료-2026년_국가숲길중앙협의회_하반기회의_개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595635&tblKey=GMN",
+   "sha256": "d16d8fb35db52ab70a46bd0d879e6fd54dc38462a82f4e6ad87f81488c35db80",
+   "bytes": 133120
+  },
+  {
+   "file": "156790596_150.hwp",
+   "format": "hwp",
+   "news_id": "156790596",
+   "title": "제11회 우주개발진흥실무위원회 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261125(조간) 제11회 우주개발진흥실무위원회 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595665&tblKey=GMN",
+   "sha256": "57b04f3ba037254afc0680737d05c9be596e391c1e7e02f892760a105456391a",
+   "bytes": 135680
+  },
+  {
+   "file": "156790660_151.hwp",
+   "format": "hwp",
+   "news_id": "156790660",
+   "title": "산림용 종자 부산물 나눔, 국민 관심 속에 이어간다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "산림용 종자 부산물 나눔, 국민 관심 속에 이어간다_보도자료.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595873&tblKey=GMN",
+   "sha256": "099505f94c69b51a94ee38344c8fa3fb9b0df105bd150cb6c8341d8eb840ad9b",
+   "bytes": 137728
+  },
+  {
+   "file": "156790679_152.hwp",
+   "format": "hwp",
+   "news_id": "156790679",
+   "title": "국민통합위원회, 대한민국 공공브랜드 대상 수상 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "국민통합위원회, 대한민국 공공브랜드 대상 수상(수정).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596058&tblKey=GMN",
+   "sha256": "cecaa6e35b6dcfda414528a4853e73e69b2f7020be682b71a63a3086497b27c6",
+   "bytes": 25383424
+  },
+  {
+   "file": "156790689_153.hwp",
+   "format": "hwp",
+   "news_id": "156790689",
+   "title": "글로벌다자외교조정관, 유엔 평화유지활동(PKO) 기여 강화 방안 협의 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-972](보도자료) 글로벌다자외교조정관 유엔 평화유지활동 기여 강화 방안 협의.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198595951&tblKey=GMN",
+   "sha256": "a5eaf6858cd70891fb9403300276bc01fcfc947760bf9dbf3c48d620a8f82e30",
+   "bytes": 299520
+  },
+  {
+   "file": "156790706_154.hwp",
+   "format": "hwp",
+   "news_id": "156790706",
+   "title": "2026년 9월 및 3분기 인구동향(출생, 사망, 혼인, 이혼) - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "2026년 9월 인구동향.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596008&tblKey=GMN",
+   "sha256": "b63680159e19c90d0fc29a8bbcc10c7374fefb3a07dcf12dbc552e6dec2643bb",
+   "bytes": 2023936
+  },
+  {
+   "file": "156790707_155.hwp",
+   "format": "hwp",
+   "news_id": "156790707",
+   "title": "2026년 10월 국내인구이동통계 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "2026년_10월_국내인구이동_보도자료.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596010&tblKey=GMN",
+   "sha256": "317d8e172f19c7030466d77a2bed39c361beed04d3a46a198d9ad98623e28f7a",
+   "bytes": 845824
+  },
+  {
+   "file": "156790710_156.hwp",
+   "format": "hwp",
+   "news_id": "156790710",
+   "title": "기상청, 극한기상 대응을 위한 한일 공동연구 협력 강화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "20261125_보도자료_기상청, 극한기상 대응을 위한 한일 공동연구 협력 강화.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596621&tblKey=GMN",
+   "sha256": "a8545dda27ddfb802e1de70be0d0c1e1384502be6680935fa40a6f3264ef0a9d",
+   "bytes": 4827136
+  },
+  {
+   "file": "156790717_157.hwp",
+   "format": "hwp",
+   "news_id": "156790717",
+   "title": "산림청, 약 2만 임업인에게 임업직불금 522억원 지급 시작 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261125)보도자료-26년_임업직불금_지급.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596071&tblKey=GMN",
+   "sha256": "cdd106c05650c35fe71c04c2f0de893bd06a76628657db9be074b8b42cdace55",
+   "bytes": 196608
+  },
+  {
+   "file": "156790726_158.hwp",
+   "format": "hwp",
+   "news_id": "156790726",
+   "title": "한국국제협력단 이사장 임명장 전수식 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-973] (보도자료) 한국국제협력단 이사장 임명장 전수식 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596104&tblKey=GMN",
+   "sha256": "e02fd94d3f783b182e33f08a7fb07233abffecf5c05b4ed2a7b10e27a890c271",
+   "bytes": 165888
+  },
+  {
+   "file": "156790743_159.hwp",
+   "format": "hwp",
+   "news_id": "156790743",
+   "title": "고군산군도 새만금사업지역 면적 80.8% 해제 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261125 고군산군도 새만금사업지역 면적 80점8퍼센트 해제.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596158&tblKey=GMN",
+   "sha256": "949b178fe58b7c83982de77c944d6fc4d71fdcbe8c53f64cda7179d0d18d6cc2",
+   "bytes": 183808
+  },
+  {
+   "file": "156790746_160.hwp",
+   "format": "hwp",
+   "news_id": "156790746",
+   "title": "지식재산 데이터, 국가데이터와 만나 새로운 가치를 만든다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(보도자료) 지식재산 데이터, 국가데이터와 만나 새로운 가치를 만든다.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596180&tblKey=GMN",
+   "sha256": "ac498f7eb067220c63a1a00562ce69c7165e0d2b8b6b4d11a28f35205a978f33",
+   "bytes": 657408
+  },
+  {
+   "file": "156790798_161.hwp",
+   "format": "hwp",
+   "news_id": "156790798",
+   "title": "2025년 임산물 생산액 7조 6천억 원, 전년보다 3%↑ - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261125)보도자료-2025년_임산물생산조사.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596360&tblKey=GMN",
+   "sha256": "c223e3fd1212bbd68e658676dc4fc0a76575076fbfe813d13dbf521008787cf9",
+   "bytes": 112640
+  },
+  {
+   "file": "156790810_162.hwp",
+   "format": "hwp",
+   "news_id": "156790810",
+   "title": "산림청, 제31차 유엔기후변화협약  산림분야 성과 거둬 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261125)보도자료-산림청__제31차_유엔기후변화협약_산림성과.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596419&tblKey=GMN",
+   "sha256": "d1e398eb131bb3c77d4a2d5c8c7a3ee4d53b146951ed477df03403e26e0d6834",
+   "bytes": 196096
+  },
+  {
+   "file": "156790831_163.hwp",
+   "format": "hwp",
+   "news_id": "156790831",
+   "title": "국민이 그리는 세종 국가상징구역, 짧은 영상(숏폼)에 담다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261118 행복청 26-100호 보도자료(국민이 그리는 세종 국가상징구역, 숏폼 영상에 담다).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596750&tblKey=GMN",
+   "sha256": "a4726a50fdc81223bbefbe2647bd5812d980e6e20f130f32d7446e08f1fbe7ee",
+   "bytes": 1157120
+  },
+  {
+   "file": "156790832_164.hwp",
+   "format": "hwp",
+   "news_id": "156790832",
+   "title": "인사발령(3급 승진) - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261125 행복청 26-101호 보도자료(3급 승진).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596752&tblKey=GMN",
+   "sha256": "9df6ddc6c837f4fb7eab24ac2b5a9c32faf2384283a5e08b95c2c67d216b9e16",
+   "bytes": 86528
+  },
+  {
+   "file": "156790838_165.hwp",
+   "format": "hwp",
+   "news_id": "156790838",
+   "title": "산림청, 기업&middot;공공기관과 산림 ESG 성공사례 공유 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261125)보도자료_산림청，_기업·공공기관과_산림_ESG_성공사례_공유.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596598&tblKey=GMN",
+   "sha256": "c1b26a235731953c0c93035b2063f05b21138e32958441692832451f8746875b",
+   "bytes": 203264
+  },
+  {
+   "file": "156790840_166.hwp",
+   "format": "hwp",
+   "news_id": "156790840",
+   "title": "전국 임도 관계자 한자리에&middot;&middot;&middot;우수사례 공유 및 정책 발전 모색 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261125)보도자료-전국_임도_관계자_한자리에···우수사례_공유_및_정책_발전_모색.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596612&tblKey=GMN",
+   "sha256": "8cecbb38de741c7c17dddeba0bf290e861a5f12c38e965004fc2ba3ec4fcf7de",
+   "bytes": 118272
+  },
+  {
+   "file": "156790869_167.hwp",
+   "format": "hwp",
+   "news_id": "156790869",
+   "title": "김진아 외교부 제2차관, 한국국제교류재단 제주 본부 방문 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-977](보도자료) 김진아 외교부 제2차관, 한국국제교류재단 제주 본부 방문.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596705&tblKey=GMN",
+   "sha256": "38a4e0c20c9e0f0b689ef8ccff9633b01c0016dec8cd190e7234a23ee5aaf131",
+   "bytes": 258048
+  },
+  {
+   "file": "156790886_168.hwp",
+   "format": "hwp",
+   "news_id": "156790886",
+   "title": "한국전통문화대학교, 디지털 기술과 국제협력으로 세계유산의 미래 모색 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "1126 한국전통문화대학교, 디지털 기술과 국제협력으로 세계유산의 미래 모색(본문).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596765&tblKey=GMN",
+   "sha256": "32c0f35ea5986572b8c217c8cd88e5d71cf3a44d1aa3a0b7b2df803792c00fa6",
+   "bytes": 160256
+  },
+  {
+   "file": "156790888_169.hwp",
+   "format": "hwp",
+   "news_id": "156790888",
+   "title": "우주신기술 지정 분야 확대 제3차 우주신기술 4건 지정 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261126(조간) 우주신기술 지정 분야 확대 제3차 우주신기술 4건 지정.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596806&tblKey=GMN",
+   "sha256": "ddc22757c0d39ef4074f69916bcb651111aaf6f0a347f29d12fc0694bf4e3b31",
+   "bytes": 963072
+  },
+  {
+   "file": "156790889_170.hwp",
+   "format": "hwp",
+   "news_id": "156790889",
+   "title": "우주물체 추락&middot;충돌 재난 관리체계 강화를 위한 워크숍 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261126(조간) 우주물체 추락·충돌 재난 관리체계 강화를 위한 워크숍 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596774&tblKey=GMN",
+   "sha256": "981e5fe24a772b4d13b89fe73fc01cec17a322d54db7090f2c6369f0f899fb1c",
+   "bytes": 297984
+  },
+  {
+   "file": "156790906_171.hwp",
+   "format": "hwp",
+   "news_id": "156790906",
+   "title": "북부지방산림청, 산림복지시설 동절기 안전사고 제로화 총력 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(북부지방산림청) 북부지방산림청, 산림복지시설 동절기 안전사고 제로화 총력.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596884&tblKey=GMN",
+   "sha256": "979b5c4a5be94452132a29cd51e78c609ac203f6db1bac4b1055b9e2b74b15f6",
+   "bytes": 207872
+  },
+  {
+   "file": "156790926_172.hwp",
+   "format": "hwp",
+   "news_id": "156790926",
+   "title": "누리호 1&middot;2&middot;3단 모사체 이송 점검 완료 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261126(배포즉시) 누리호 1·2·3단 모사체 이송 점검 완료.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198596927&tblKey=GMN",
+   "sha256": "0e2c9a3e50f1390557d72de18c893d69f1e08320bcd8ea41cff05ffa300410b8",
+   "bytes": 132608
+  },
+  {
+   "file": "156790951_173.hwp",
+   "format": "hwp",
+   "news_id": "156790951",
+   "title": "날씨 예측은 더 정밀하게, 위험정보는 더 빠르게! 한층 촘촘해진 겨울철 기상 안전 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "20261126_보도자료_날씨 예측은 더 정밀하게, 위험정보는 더 빠르게! 한층 촘촘해진 겨울철 기상 안전.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597038&tblKey=GMN",
+   "sha256": "fe29a3c6325ff895446340a1628525558c392adc2a73a2525fb40fc9293a9dc2",
+   "bytes": 3125248
+  },
+  {
+   "file": "156790983_174.hwp",
+   "format": "hwp",
+   "news_id": "156790983",
+   "title": "함께 모은 미선나무 자원, 공동연구로 보존&middot;활용 가능성 넓힌다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "함께 모은 미선나무 자원， 공동연구로 보존·활용 가능성 넓힌다_보도자료.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597188&tblKey=GMN",
+   "sha256": "e1c631d672da9c05a99155817d4710caae31a10ab224ba5a931c92f3643b676d",
+   "bytes": 125440
+  },
+  {
+   "file": "156791007_175.hwp",
+   "format": "hwp",
+   "news_id": "156791007",
+   "title": "국가데이터처, 유엔마약범죄사무소(UNODC)와 범죄분류 공동세미나 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[국가데이터처] 국가데이터처 유엔마약범죄사무소(UNODC)와 범죄분류 공동세미나 개최(보도자료).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597249&tblKey=GMN",
+   "sha256": "036ef6feb822b4566dd4f729e7ac092fb166a1307ae464178c37436c0463771d",
+   "bytes": 10207744
+  },
+  {
+   "file": "156791014_176.hwp",
+   "format": "hwp",
+   "news_id": "156791014",
+   "title": "통합위, 김포공항 1차 행사에 이어 제주공항에서 두 번째 행사 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "통합위, 김포공항 1차 행사에 이어 제주공항에서 두 번째 행사 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597289&tblKey=GMN",
+   "sha256": "a873b8457ce75267e106b90f40eb400e3269916b71ed81c211ab8b102738551b",
+   "bytes": 3938816
+  },
+  {
+   "file": "156791017_177.hwp",
+   "format": "hwp",
+   "news_id": "156791017",
+   "title": "2026년도 재외공관장회의 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-980](보도자료) 2026년도 재외공관장회의 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597313&tblKey=GMN",
+   "sha256": "4e58873bbfe4e82224407e76702e4bc1a8a9486980af5b21f046049e6ac6d209",
+   "bytes": 206848
+  },
+  {
+   "file": "156791017_178.hwp",
+   "format": "hwp",
+   "news_id": "156791017",
+   "title": "2026년도 재외공관장회의 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "붙임_2026년도 재외공관장회의 일정.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597315&tblKey=GMN",
+   "sha256": "3c585b223c18ceaf703fb7bb1c44f1460ff108cd2f0bd3041a61da2dde285fa4",
+   "bytes": 74752
+  },
+  {
+   "file": "156791019_179.hwp",
+   "format": "hwp",
+   "news_id": "156791019",
+   "title": "2026 라틴아메리카 협력센터 심포지엄 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-981](보도자료) 2026 라틴아메리카 협력센터 심포지엄 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597324&tblKey=GMN",
+   "sha256": "99793988477cf82d86f547b2c241648f6314bd8e6a20a1e6f25ffdb8d31b0808",
+   "bytes": 211456
+  },
+  {
+   "file": "156791022_180.hwp",
+   "format": "hwp",
+   "news_id": "156791022",
+   "title": "국가데이터처, 실용통계교육 컨퍼런스 개최 보도자료 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "국가데이터처 실용통계교육 컨퍼런스 개최(보도자료).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597357&tblKey=GMN",
+   "sha256": "aa383bd661dfa7f93e24db56e9721e3a092e5538e4ffb1a941029d2edb605f1a",
+   "bytes": 1693696
+  },
+  {
+   "file": "156791037_181.hwp",
+   "format": "hwp",
+   "news_id": "156791037",
+   "title": "한-이란 외교장관 통화(11.26.) 결과 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-982](보도자료) 한-이란 외교장관 통화(11.26.) 결과.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597398&tblKey=GMN",
+   "sha256": "afb2dc5c559493a4076781150a05fb5b3be9b36cc46786ccde72acc4d8418f11",
+   "bytes": 222208
+  },
+  {
+   "file": "156791040_182.hwp",
+   "format": "hwp",
+   "news_id": "156791040",
+   "title": "북부지방산림청, 따뜻한 겨울 나기 '사랑의 땔감 나누기' 행사 실시 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(북부지방산림청) 북부지방산림청, 따뜻한 겨울 나기 ‘사랑의 땔감 나누기’ 행사 실시.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597441&tblKey=GMN",
+   "sha256": "a180fcc515afd07829ae28b89578baf753afdf4a0d4f92966f6c1a1ead0431b7",
+   "bytes": 228864
+  },
+  {
+   "file": "156791055_183.hwp",
+   "format": "hwp",
+   "news_id": "156791055",
+   "title": "2026년 종합부동산세, 12월 15일까지 납부하세요 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "2026년 종합부동산세, 12월 15일까지 납부하세요.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598105&tblKey=GMN",
+   "sha256": "d28fcd538867283b7bb69a53118f387ec333dc0352e4d2762dfb4003121fa4b8",
+   "bytes": 2572288
+  },
+  {
+   "file": "156791067_184.hwp",
+   "format": "hwp",
+   "news_id": "156791067",
+   "title": "재외공관 역할 재창조 이행 특별성과 포상금 지급 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "붙임_재외공관 역할 재창조 이행 성과 우수사례(총 23건).hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597623&tblKey=GMN",
+   "sha256": "985b326355cbf97e139665dff79e438744e3ef7bfe7b993ec76f596e0e25cb99",
+   "bytes": 92160
+  },
+  {
+   "file": "156791069_185.hwp",
+   "format": "hwp",
+   "news_id": "156791069",
+   "title": "위성정보로 미래를 여는 도전 「2026 스페이스 해커톤」 결선 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261126(배포즉시) 위성정보로 미래를 여는 도전 「2026 스페이스 해커톤」 결선 개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597632&tblKey=GMN",
+   "sha256": "6266f33bb48195342daafa2fed892d10d7fce67027a7d84a764cf13ab1c0ec56",
+   "bytes": 140288
+  },
+  {
+   "file": "156791070_186.hwp",
+   "format": "hwp",
+   "news_id": "156791070",
+   "title": "대기오염과 해양보호 등 환경 도전에 대한 동북아 공동 대응 강화 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "[26-986](보도자료) 대기오염과 해양보호 등 환경 도전에 대한 동북아 공동 대응 강화.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597634&tblKey=GMN",
+   "sha256": "8a41d13d5e49853b032ad6d4afa712e2896f8bd2c7d1d263a910e7be355127e3",
+   "bytes": 209920
+  },
+  {
+   "file": "156791093_187.hwp",
+   "format": "hwp",
+   "news_id": "156791093",
+   "title": "북부지방산림청, 산림유전자원보호구역 확대 지정 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(북부지방산림청) 북부지방산림청, 산림유전자원보호구역 확대 지정.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597735&tblKey=GMN",
+   "sha256": "9cae616b37763d2d717466b39631e344af70f2170a9ed85f71f8cb5dff24b866",
+   "bytes": 109056
+  },
+  {
+   "file": "156791142_188.hwp",
+   "format": "hwp",
+   "news_id": "156791142",
+   "title": "산림청, 범정부 적극행정 우수사례 경진대회에서 최우수상(국무총리상) 수상 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)_보도자료-적극행정_우수사례_경진대회_수상.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597935&tblKey=GMN",
+   "sha256": "5176bed64b0c5bd590709434d85c0db9d5c440434c8ddcae1569d5ac94a86fa0",
+   "bytes": 189952
+  },
+  {
+   "file": "156791145_189.hwp",
+   "format": "hwp",
+   "news_id": "156791145",
+   "title": "극한 환경 재현한 민간 최대 규모 '드론 비행시험평가 기반' 구축 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128(조간) 극한 환경 재현한 민간 최대 규모 &#039;드론 비행시험평가 기반&#039; 구축.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597904&tblKey=GMN",
+   "sha256": "a9b304f5eb6827d954aa7b75d3943fe6279c13306801ef2fde44b28f49cbe642",
+   "bytes": 817664
+  },
+  {
+   "file": "156791156_190.hwp",
+   "format": "hwp",
+   "news_id": "156791156",
+   "title": "산림청, 겨울 앞두고 산림 주변 화목보일러 안전 살펴 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)보도자료-동절기_이전_산림인접지역_화목보일러_점검.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198597991&tblKey=GMN",
+   "sha256": "2d42b45a18c87b0439572207f8f13a03c3da53c079328620a60d2d6c7f9694d0",
+   "bytes": 131072
+  },
+  {
+   "file": "156791158_191.hwp",
+   "format": "hwp",
+   "news_id": "156791158",
+   "title": "&quot;신체 닿기 전 '뚝' 멈추는 체인톱… 산림 현장의 고민,  '국민안전 발명품'으로 재탄생!&quot; - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)보도자료-“신체_닿기_전_‘뚝’_멈추는_체인톱…_산림_현장의_고민__‘국민안전_발명품’으로_재탄생!”.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598007&tblKey=GMN",
+   "sha256": "ef0e4276186c7f8cf56363cde4b3b7b599672e3690f05790369577280cf5fc60",
+   "bytes": 6275072
+  },
+  {
+   "file": "156791162_192.hwp",
+   "format": "hwp",
+   "news_id": "156791162",
+   "title": "새만금개발청, 새만금 관광분야 개발 방향 전문가 의견 수렴 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261127 새만금개발청 새만금 관광분야 개발 방향 전문가 의견 수렴.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598010&tblKey=GMN",
+   "sha256": "f19d227e92b1e748cef984b285884f814afded79b3e3613b31f39bcb4dea93e4",
+   "bytes": 229888
+  },
+  {
+   "file": "156791170_193.hwp",
+   "format": "hwp",
+   "news_id": "156791170",
+   "title": "산림청, 소나무재선충병 대응 국제심포지엄 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)보도자료-산림청__소나무재선충병_대응_국제심포지엄_개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598078&tblKey=GMN",
+   "sha256": "71cb939e023194c5e0715c9af5498d8eb559774e342b29486f744cb780a4fcfe",
+   "bytes": 196608
+  },
+  {
+   "file": "156791170_194.hwp",
+   "format": "hwp",
+   "news_id": "156791170",
+   "title": "산림청, 소나무재선충병 대응 국제심포지엄 개최 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261126)영문보도자료-산림청__소나무재선충병_대응_국제심포지엄_개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598081&tblKey=GMN",
+   "sha256": "b83cea45168216b03e21b278719c87aa42a98d0b2f13b8bbf2c322513d5db4ec",
+   "bytes": 181248
+  },
+  {
+   "file": "156791171_195.hwp",
+   "format": "hwp",
+   "news_id": "156791171",
+   "title": "뉴스페이스 펀드 운용사와 민간투자 활성화 방안 논의 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "261128(조간) 뉴스페이스 펀드 운용사와 민간투자 활성화 방안 논의.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598098&tblKey=GMN",
+   "sha256": "4a82d958bcaee403a20c2be902779e38ddc91f9f79ccdc833a0fc236303ad2c8",
+   "bytes": 310784
+  },
+  {
+   "file": "156791191_196.hwp",
+   "format": "hwp",
+   "news_id": "156791191",
+   "title": "산림청, 소나무재선충병 현장 중심의 방제 실행력 높인다 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261127)보도자료-국가방제대응단_상황관리_6차_회의_개최.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598171&tblKey=GMN",
+   "sha256": "785847b66933e95fad76a8844f3b7919417207db848c5ba1207cdbb24343b96c",
+   "bytes": 204288
+  },
+  {
+   "file": "156791199_197.hwp",
+   "format": "hwp",
+   "news_id": "156791199",
+   "title": "산림청-지방정부, 산림분야 NDC 실행력 강화에 뜻 모아 - 보도자료 | 브리핑룸 | 대한민국 정책브리핑",
+   "original_name": "(261127)보도자료-산림청-지방정부__산림분야_NDC_실행력_강화에_뜻_모아.hwp",
+   "url": "https://www.korea.kr/common/download.do?fileId=198598211&tblKey=GMN",
+   "sha256": "445a43029c04c08b0be97becb0d35aa14063049ad35011addddaf6354f1b6e14",
+   "bytes": 131072
   }
  ]
 }

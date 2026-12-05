@@ -33,29 +33,37 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0
 
 ## Public HWPX (government press releases, reference from the document XML)
 
-25 documents. Scores in %, failures count as 0.
+105 documents. Scores in %, failures count as 0.
 
 | Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|
-| hwpx2md | 25/25 | 96.5 | 98.9 | – | 98.9 | 99.0 | 93.6 | 10 |
-| openhanji | 25/25 | 96.5 | 98.9 | – | 98.9 | 99.0 | 93.6 | 13 |
-| unhwp | 25/25 | 100.0 | 100.0 | – | 100.0 | 96.9 | 98.0 | 3 |
-| kordoc | 25/25 | 100.0 | 100.0 | – | 100.0 | 90.5 | 84.0 | 303 |
-| pyhwpxlib | 25/25 | 99.9 | 97.5 | – | 100.0 | 75.1 | 50.5 | 103 |
-| xberg | 25/25 | 100.0 | 100.0 | – | 100.0 | 72.3 | 49.5 | 6 |
-| pyhwp2md | 25/25 | 99.2 | 37.3 | – | 98.9 | 71.5 | 47.5 | 10 |
-| airun-hwp | 25/25 | 96.5 | 98.9 | – | 98.9 | 71.5 | 47.5 | 81 |
+| openhanji | 105/105 | 95.8 | 98.9 | – | 99.3 | 99.4 | 92.3 | 12 |
+| unhwp | 105/105 | 100.0 | 100.0 | – | 100.0 | 99.3 | 99.5 | 2 |
+| hwpx2md | 105/105 | 95.7 | 99.3 | – | 99.0 | 98.7 | 91.7 | 8 |
+| kordoc | 105/105 | 100.0 | 99.5 | – | 100.0 | 95.1 | 88.9 | 373 |
+| pyhwpxlib | 105/105 | 99.8 | 98.0 | – | 100.0 | 82.5 | 55.5 | 105 |
+| xberg | 105/105 | 99.9 | 100.0 | – | 99.9 | 81.7 | 55.4 | 5 |
+| pyhwp2md | 105/105 | 98.6 | 40.2 | – | 99.3 | 81.1 | 51.8 | 7 |
+| airun-hwp | 105/105 | 95.6 | 98.9 | – | 99.3 | 81.1 | 51.8 | 86 |
 
 ## Public HWP (government press releases, reference from Hancom's preview text)
 
-25 documents. Scores in %, failures count as 0.
+93 documents. Scores in %, failures count as 0.
 
 | Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|
-| kordoc | 25/25 | 100.0 | 100.0 | – | – | – | – | 256 |
-| unhwp | 25/25 | 100.0 | 100.0 | – | – | – | – | 1 |
-| hwpx2md | 25/25 | 99.7 | 100.0 | – | – | – | – | 9 |
-| xberg | 25/25 | 98.8 | 55.2 | – | – | – | – | 3 |
-| pyhwp | 25/25 | 82.6 | 100.0 | – | – | – | – | 303 |
-| pyhwp-txt | 25/25 | 44.5 | 96.1 | – | – | – | – | 189 |
-| pyhwp2md | 25/25 | 23.7 | 100.0 | – | – | – | – | 97 |
+| kordoc | 93/93 | 99.6 | 99.7 | – | – | – | – | 271 |
+| unhwp | 93/93 | 98.6 | 99.1 | – | – | – | – | 1 |
+| hwpx2md | 93/93 | 98.3 | 99.7 | – | – | – | – | 9 |
+| xberg | 93/93 | 96.0 | 60.8 | – | – | – | – | 3 |
+| pyhwp | 90/93 | 90.2 | 96.2 | – | – | – | – | 296 |
+| pyhwp-txt | 93/93 | 41.9 | 94.1 | – | – | – | – | 195 |
+| pyhwp2md | 93/93 | 8.3 | 88.0 | – | – | – | – | 100 |
+
+## Failures
+
+| Corpus | Document | Parser | Status | Error |
+|---|---|---|---|---|
+| public | 156790505_142.hwp | pyhwp | timeout |  |
+| public | 156790506_143.hwp | pyhwp | timeout |  |
+| public | 156790706_154.hwp | pyhwp | timeout |  |
