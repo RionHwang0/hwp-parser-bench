@@ -52,12 +52,12 @@ body is encrypted, and only kordoc and pyhwp read it; the others return Hancom's
 stored preview text mixes in an earlier draft, which costs every parser the
 same third of that file.
 
-### Synthetic documents: 12 cases with exact ground truth
+### Synthetic documents: 13 cases with exact ground truth
 
 Merged header cells, row-spanning category columns, an application-form
 layout, multi-paragraph cells, a nested table, empty cells, footnotes,
-interleaved text and tables, a 12-column table and a 260-block report. Each
-case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.md).
+interleaved text and tables, a 12-column table, a 260-block report and a floating
+picture with a caption. Each case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.md).
 
 | Parser | HWPX table cells | HWPX tables exact | Footnotes | HWP table cells |
 |---|---|---|---|---|
@@ -70,6 +70,41 @@ case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.m
 | airun-hwp | 86.8 | 60.0 | 0.0 | – (HWPX only) |
 | xberg | 86.8 | 65.0 | 100.0 | 95.0 |
 | pyhwp (`hwp5html`) | – (HWP only) | – | 0.0 | 100.0 |
+
+### Check floating-caption reading order before a release
+
+A picture is anchored between `도서관은 겨울에도` and `저녁까지 문을 연다.` in
+the same paragraph. The picture floats on the right. A reader should get the
+complete sentence, then the caption `그림 1. 야간 개관 안내`, then the next
+paragraph (`안내문은 입구에 있다.`). Both files are generated from the same case.
+
+[HWP fixture](corpus/synthetic/13_floating_caption.hwp) · [HWPX fixture](corpus/synthetic/13_floating_caption.hwpx) · [Expected paragraphs](corpus/synthetic/13_floating_caption.json)
+
+From the repository root, run your installed parser on each file. This example
+uses the OpenDocKit CLI. The check uses Python's standard library and returns
+a nonzero exit status when a paragraph is missing, interrupted or out of order.
+
+```bash
+(
+  set -e
+  fixture=corpus/synthetic/13_floating_caption
+  out=$(mktemp -d)
+  trap 'rm -r "$out"' EXIT
+  for ext in hwp hwpx; do
+    opendockit "$fixture.$ext" > "$out/$ext.md"
+    python -m bench.check "$fixture.json" "$out/$ext.md"
+  done
+)
+```
+
+To reproduce either revision with uv, set `rev` to the full commit SHA and
+use `uvx --python 3.12 --from "git+https://github.com/hyeonsang010716/OpenDocKit.git@$rev" opendockit`
+in place of `opendockit` in the loop.
+
+The parent of OpenDocKit's fix produced `text=0.667 order=1.000` for both
+files. Only the caption and final paragraph matched. After the fix, all three
+paragraphs matched in order (`text=1.000 order=1.000`).
+[Before](https://github.com/hyeonsang010716/OpenDocKit/commit/5f1f609b925b2bd7902d6ddd5e923b051930811f) · [After](https://github.com/hyeonsang010716/OpenDocKit/commit/bc26477dd9220ed92e3efbb75fe111401df29c2c) · [Upstream report and fix](https://github.com/hyeonsang010716/OpenDocKit/pull/270)
 
 ## What the numbers say
 
@@ -227,7 +262,7 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 
 ## 한국어 요약
 
-공개된 HWP/HWPX → Markdown 파서 9종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 198건(HWPX 105, HWP 93)과 정답이 있는 합성 문서 12종입니다. 보도자료는 중첩 표, 글상자, 표 캡션, 수식, 서식이 들어간 까다로운 문서를 포함합니다.
+공개된 HWP/HWPX → Markdown 파서 9종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 198건(HWPX 105, HWP 93)과 정답이 있는 합성 문서 13종입니다. 보도자료는 중첩 표, 글상자, 표 캡션, 수식, 서식이 들어간 까다로운 문서를 포함합니다. 새 합성 문서는 그림 캡션이 한 문장을 두 조각으로 가르는 오류를 검사합니다. [재현 방법](#check-floating-caption-reading-order-before-a-release)
 
 - **unhwp와 kordoc이 가장 무난합니다.** HWP와 HWPX를 모두 읽고, 본문 누락이 없고(unhwp는 암호화된 배포용 문서 1건 제외), 각주도 보존합니다. unhwp는 매우 빠르고(문서당 1~3ms), kordoc은 PDF·DOCX·스캔 이미지까지 처리합니다.
 - **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 95.6~95.8%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.

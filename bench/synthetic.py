@@ -14,6 +14,7 @@ authors, so HWP results on this corpus are reported separately.
 
 from __future__ import annotations
 
+import base64
 import json
 import random
 import warnings
@@ -114,6 +115,30 @@ class Case:
 
 def grid(rows, cols, fn):
     return {(r, c): fn(r, c) for r in range(rows) for c in range(cols)}
+
+
+def floating_caption() -> Case:
+    c = Case(
+        "13_floating_caption",
+        "A floating picture anchored between words has its caption after the complete paragraph",
+    )
+    before, after = "도서관은 겨울에도 ", "저녁까지 문을 연다."
+    caption = "그림 1. 야간 개관 안내"
+    paragraph = c.doc.add_paragraph(before)
+    # A one-pixel grey PNG supplies the picture without an external asset.
+    png = base64.b64decode(
+        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAAAAAA6fptV"
+        "AAAACklEQVR4nGMIAAAAUgBR9yHZtwAAAABJRU5ErkJggg=="
+    )
+    image = c.doc.media.add_image(png, "png")
+    picture = paragraph.add_picture(image, width=2800, height=2000)
+    picture.set_position(treat_as_char=False, horizontal_relative_to="PARA", horizontal_alignment="RIGHT")
+    picture.set_caption(caption, side="BOTTOM")
+    paragraph.add_run(after)
+
+    c.blocks.extend([{"type": "p", "text": before + after}, {"type": "p", "text": caption}])
+    c.para("안내문은 입구에 있다.")
+    return c
 
 
 def build() -> list:
@@ -226,6 +251,8 @@ def build() -> list:
                        **{(i, 0): f"지표 {section + 1}-{i}" for i in range(1, 4)},
                        **{(i, j): f"{rng.randint(1, 100)}%" for i in range(1, 4) for j in (1, 2)}})
     cases.append(c)
+
+    cases.append(floating_caption())
 
     for case in cases:
         case.save()

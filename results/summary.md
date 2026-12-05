@@ -2,34 +2,34 @@
 
 Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0, pyhwp 0.1b15, pyhwp-txt 0.1b15, pyhwp2md 0.1.3, pyhwpxlib 0.18.3, unhwp 0.24.2, xberg 1.5.5
 
-## Synthetic HWPX (12 documents with ground truth)
+## Synthetic HWPX (generated ground truth)
 
-12 documents. Scores in %, failures count as 0.
-
-| Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
-|---|---|---|---|---|---|---|---|---|
-| kordoc | 12/12 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 271 |
-| openhanji | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 100.0 | 100.0 | 3 |
-| unhwp | 12/12 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
-| hwpx2md | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 95.0 | 95.0 | 2 |
-| pyhwp2md | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 91.8 | 65.0 | 3 |
-| pyhwpxlib | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 91.8 | 70.0 | 83 |
-| airun-hwp | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 86.8 | 60.0 | 74 |
-| xberg | 12/12 | 100.0 | 100.0 | 100.0 | 95.0 | 86.8 | 65.0 | 2 |
-
-## Synthetic HWP (same 12 documents; experimental HWP writer, see notes)
-
-12 documents. Scores in %, failures count as 0.
+13 documents. Scores in %, failures count as 0.
 
 | Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|
-| kordoc | 12/12 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 232 |
-| pyhwp | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 100.0 | 100.0 | 123 |
-| unhwp | 12/12 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
-| xberg | 12/12 | 100.0 | 100.0 | 100.0 | 100.0 | 95.0 | 95.0 | 2 |
-| hwpx2md | 12/12 | 100.0 | 100.0 | 0.0 | 100.0 | 86.8 | 65.0 | 3 |
-| pyhwp2md | 12/12 | 81.0 | 84.5 | 100.0 | 78.8 | 7.8 | 0.0 | 84 |
-| pyhwp-txt | 12/12 | 100.0 | 100.0 | 100.0 | 1.8 | 0.0 | 0.0 | 112 |
+| kordoc | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 269 |
+| openhanji | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 100.0 | 100.0 | 3 |
+| unhwp | 13/13 | 95.2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
+| hwpx2md | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 95.0 | 95.0 | 2 |
+| pyhwp2md | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 91.8 | 65.0 | 3 |
+| pyhwpxlib | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 91.8 | 70.0 | 83 |
+| airun-hwp | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 86.8 | 60.0 | 74 |
+| xberg | 13/13 | 95.2 | 100.0 | 100.0 | 95.0 | 86.8 | 65.0 | 2 |
+
+## Synthetic HWP (experimental HWP writer, see notes)
+
+13 documents. Scores in %, failures count as 0.
+
+| Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
+|---|---|---|---|---|---|---|---|---|
+| kordoc | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 233 |
+| pyhwp | 13/13 | 100.0 | 100.0 | 0.0 | 100.0 | 100.0 | 100.0 | 122 |
+| unhwp | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
+| xberg | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 95.0 | 95.0 | 2 |
+| hwpx2md | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 86.8 | 65.0 | 3 |
+| pyhwp2md | 13/13 | 83.7 | 86.7 | 100.0 | 78.8 | 7.8 | 0.0 | 85 |
+| pyhwp-txt | 13/13 | 90.5 | 100.0 | 100.0 | 1.8 | 0.0 | 0.0 | 111 |
 
 ## Public HWPX (government press releases, reference from the document XML)
 

@@ -17,8 +17,8 @@ from pathlib import Path
 RESULTS = Path(__file__).resolve().parents[1] / "results"
 METRICS = ["text", "order", "footnotes", "table_text", "table_cells", "table_exact"]
 GROUPS = [
-    ("synthetic", "hwpx", "Synthetic HWPX (12 documents with ground truth)"),
-    ("synthetic", "hwp", "Synthetic HWP (same 12 documents; experimental HWP writer, see notes)"),
+    ("synthetic", "hwpx", "Synthetic HWPX (generated ground truth)"),
+    ("synthetic", "hwp", "Synthetic HWP (experimental HWP writer, see notes)"),
     ("public", "hwpx", "Public HWPX (government press releases, reference from the document XML)"),
     ("public", "hwp", "Public HWP (government press releases, reference from Hancom's preview text)"),
 ]

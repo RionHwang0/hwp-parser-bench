@@ -1,0 +1,19 @@
+{
+ "name": "13_floating_caption",
+ "description": "A floating picture anchored between words has its caption after the complete paragraph",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "도서관은 겨울에도 저녁까지 문을 연다."
+  },
+  {
+   "type": "p",
+   "text": "그림 1. 야간 개관 안내"
+  },
+  {
+   "type": "p",
+   "text": "안내문은 입구에 있다."
+  }
+ ],
+ "footnotes": []
+}
