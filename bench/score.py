@@ -50,9 +50,10 @@ _NOISE = re.compile(
 # Markdown that carries no document text of its own: an image (``![alt](src)``, which a
 # parser may place mid-sentence where the picture is anchored) goes; a link keeps only
 # its label, since the URL is usually the label repeated; an autolink keeps its URL. An
-# escaped bracket (``\[``) is text, not markup.
-_MD_IMAGE = re.compile(r"(?<!\\)!\[[^\]\n]*\]\([^)\s]*(?:\s+\"[^\"]*\")?\)")
-_MD_LINK = re.compile(r"(?<!\\)\[((?:\\.|[^\]\\\n])*)\]\([^)\s]*(?:\s+\"[^\"]*\")?\)")
+# escaped bracket (``\[``) is text, not markup; an escaped parenthesis inside a URL
+# (``(https://a.kr/\))``) belongs to the URL.
+_MD_IMAGE = re.compile(r"(?<!\\)!\[[^\]\n]*\]\((?:\\.|[^)\s\\])*(?:\s+\"[^\"]*\")?\)")
+_MD_LINK = re.compile(r"(?<!\\)\[((?:\\.|[^\]\\\n])*)\]\((?:\\.|[^)\s\\])*(?:\s+\"[^\"]*\")?\)")
 _AUTOLINK = re.compile(r"<((?:https?|ftp|mailto):[^<>\s]+)>")
 
 
