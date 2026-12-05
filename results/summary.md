@@ -1,6 +1,6 @@
 # Results
 
-Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0, pyhwp 0.1b15, pyhwp-txt 0.1b15, pyhwp2md 0.1.3, pyhwpxlib 0.18.3, unhwp 0.24.2, xberg 1.5.5
+Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0, pyhwp 0.1b15, pyhwp-txt 0.1b15, pyhwp2md 0.1.3, pyhwpxlib 0.18.3, rhwp-python 0.8.1, unhwp 0.24.2, xberg 1.5.5
 
 ## Synthetic HWPX (generated ground truth)
 
@@ -12,6 +12,7 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0
 | openhanji | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 100.0 | 100.0 | 3 |
 | unhwp | 13/13 | 95.2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
 | hwpx2md | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 95.0 | 95.0 | 2 |
+| rhwp-python | 13/13 | 95.2 | 100.0 | 100.0 | 95.0 | 95.0 | 95.0 | 1 |
 | pyhwp2md | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 91.8 | 65.0 | 3 |
 | pyhwpxlib | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 91.8 | 70.0 | 83 |
 | airun-hwp | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 86.8 | 60.0 | 74 |
@@ -27,6 +28,7 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0
 | pyhwp | 13/13 | 100.0 | 100.0 | 0.0 | 100.0 | 100.0 | 100.0 | 122 |
 | unhwp | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
 | xberg | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 95.0 | 95.0 | 2 |
+| rhwp-python | 13/13 | 95.2 | 100.0 | 100.0 | 95.0 | 95.0 | 95.0 | 1 |
 | hwpx2md | 13/13 | 95.2 | 100.0 | 0.0 | 100.0 | 86.8 | 65.0 | 3 |
 | pyhwp2md | 13/13 | 83.7 | 86.7 | 100.0 | 78.8 | 7.8 | 0.0 | 85 |
 | pyhwp-txt | 13/13 | 90.5 | 100.0 | 100.0 | 1.8 | 0.0 | 0.0 | 111 |
@@ -37,6 +39,7 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0
 
 | Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|
+| rhwp-python | 105/105 | 99.5 | 98.4 | – | 99.9 | 99.8 | 98.8 | 5 |
 | openhanji | 105/105 | 95.8 | 98.9 | – | 99.3 | 99.4 | 92.3 | 12 |
 | unhwp | 105/105 | 100.0 | 100.0 | – | 100.0 | 99.3 | 99.5 | 2 |
 | hwpx2md | 105/105 | 95.7 | 99.3 | – | 99.0 | 98.7 | 91.7 | 8 |
@@ -53,6 +56,7 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, openhanji 0.1.0
 | Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|
 | kordoc | 93/93 | 99.6 | 99.7 | – | – | – | – | 271 |
+| rhwp-python | 93/93 | 98.9 | 99.6 | – | – | – | – | 3 |
 | unhwp | 93/93 | 98.6 | 99.1 | – | – | – | – | 1 |
 | hwpx2md | 93/93 | 98.3 | 99.7 | – | – | – | – | 9 |
 | xberg | 93/93 | 96.0 | 60.8 | – | – | – | – | 3 |
