@@ -26,7 +26,8 @@ filled-in forms. Scores in %.
 |---|---|---|---|---|---|
 | [unhwp](https://github.com/iyulab/unhwp) 0.24.2 | **100.0** | **100.0** | 99.3 | **99.5** | **2** |
 | [kordoc](https://github.com/chrisryugj/kordoc) 4.25.41 | **100.0** | **100.0** | 95.1 | 88.9 | 373 |
-| [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 95.8 | 99.3 | **99.4** | 92.3 | 12 |
+| [rhwp-python](https://github.com/DanMeon/rhwp-python) 0.8.1 | 99.5 | 99.9 | **99.8** | 98.8 | 5 |
+| [openhanji](https://pypi.org/project/openhanji/) 0.1.0 | 95.8 | 99.3 | 99.4 | 92.3 | 12 |
 | [hwpx2md](https://pypi.org/project/hwpx2md/) 0.1.0 | 95.7 | 99.0 | 98.7 | 91.7 | 8 |
 | [pyhwpxlib](https://pypi.org/project/pyhwpxlib/) 0.18.3 (HTML) | 99.8 | **100.0** | 82.5 | 55.5 | 105 |
 | [xberg](https://github.com/xberg-io/xberg) 1.5.5 | 99.9 | 99.9 | 81.7 | 55.4 | 5 |
@@ -38,6 +39,7 @@ filled-in forms. Scores in %.
 | Parser | Text | Median ms |
 |---|---|---|
 | kordoc 4.25.41 | **99.6** | 271 |
+| rhwp-python 0.8.1 | 98.9 | 3 |
 | unhwp 0.24.2 | 98.6 | **1** |
 | hwpx2md 0.1.0 | 98.3 | 9 |
 | xberg 1.5.5 | 96.0 | 3 |
@@ -46,9 +48,9 @@ filled-in forms. Scores in %.
 | pyhwp2md 0.1.3 | 8.3 | 100 |
 
 No parser crashed. pyhwp's `hwp5html` ran past the 120-second limit on 3 HWP
-files, which count as 0. One HWP file is a distribution document (배포용): its
-body is encrypted, and only kordoc and pyhwp read it; the others return Hancom's
-"newer viewer needed" notice, which costs them about one point. One file's
+files, which count as 0. On the distribution document (배포용), kordoc, rhwp-python
+and pyhwp's `hwp5html` recovered all the reference paragraphs. Several parsers
+returned only Hancom's "newer viewer needed" notice. One file's
 stored preview text mixes in an earlier draft, which costs every parser the
 same third of that file.
 
@@ -64,6 +66,7 @@ picture with a caption. Each case exists as HWPX and HWP. Full tables: [results/
 | kordoc | 100.0 | 100.0 | 100.0 | 100.0 |
 | unhwp | 100.0 | 100.0 | 100.0 | 100.0 |
 | openhanji | 100.0 | 100.0 | 0.0 | – (HWPX only) |
+| rhwp-python | 95.0 | 95.0 | 100.0 | 95.0 |
 | hwpx2md | 95.0 | 95.0 | 0.0 | 86.8 |
 | pyhwpxlib | 91.8 | 70.0 | 0.0 | – (HWPX only) |
 | pyhwp2md | 91.8 | 65.0 | 0.0 | 7.8 |
@@ -141,11 +144,17 @@ paragraphs matched in order (`text=1.000 order=1.000`).
   (#248 text inside fields, #249 footnotes) take `hwp5html` from 82.6% to
   100% text on the first 25 public HWP files and from 0% to 100% footnotes.
   Results above are for the released versions.
-- **On real tables, openhanji places the most cells right** (99.4%, hwpx2md
-  98.7%), apart from the line-break issue above, and **unhwp gets the most
+- **On the public HWPX files, rhwp-python places the most cells right**
+  (99.8%, followed by openhanji at 99.4%), and **unhwp gets the most
   tables exactly right** (99.5%). kordoc drops empty rows and lifts a table's
   title row out as a paragraph above it, a reasonable choice for reading that
   this benchmark scores as misplaced cells (95.1%).
+- **rhwp-python drops the inner table when exporting case 07 to Markdown.**
+  Both files retain “2단계 / 세부 일정” from the outer table. The inner table still
+  has six cells in the document IR, including “3월 / 설계 / 개발팀”. All six are
+  missing from the Markdown. On case 13 the caption is present as image alt text,
+  which the paragraph scorer strips. [Case 07 reference](corpus/synthetic/07_nested_table.json) ·
+  [Reproduction on rhwp-python #35](https://github.com/DanMeon/rhwp-python/issues/35#issuecomment-7438362766)
 - **Layout tables are handled differently.** Press releases use one-row or
   one-column tables as title boxes. kordoc and unhwp turn some boxes into
   prose; this benchmark treats that as correct (see Scoring) and only scores
@@ -262,13 +271,14 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 
 ## 한국어 요약
 
-공개된 HWP/HWPX → Markdown 파서 9종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 198건(HWPX 105, HWP 93)과 정답이 있는 합성 문서 13종입니다. 보도자료는 중첩 표, 글상자, 표 캡션, 수식, 서식이 들어간 까다로운 문서를 포함합니다. 새 합성 문서는 그림 캡션이 한 문장을 두 조각으로 가르는 오류를 검사합니다. [재현 방법](#check-floating-caption-reading-order-before-a-release)
+공개된 HWP/HWPX → Markdown 파서 10종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 198건(HWPX 105, HWP 93)과 정답이 있는 합성 문서 13종입니다. 보도자료는 중첩 표, 글상자, 표 캡션, 수식, 서식이 들어간 까다로운 문서를 포함합니다. 새 합성 문서는 그림 캡션이 한 문장을 두 조각으로 가르는 오류를 검사합니다. [재현 방법](#check-floating-caption-reading-order-before-a-release)
 
 - **unhwp와 kordoc이 가장 무난합니다.** HWP와 HWPX를 모두 읽고, 본문 누락이 없고(unhwp는 암호화된 배포용 문서 1건 제외), 각주도 보존합니다. unhwp는 매우 빠르고(문서당 1~3ms), kordoc은 PDF·DOCX·스캔 이미지까지 처리합니다.
 - **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 95.6~95.8%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.
 - **병합 셀을 무시하는 파서(pyhwpxlib, pyhwp2md, airun-hwp)는** 2단 머리글 표에서 값이 엉뚱한 열에 붙습니다. 글자는 다 남아 있어도 LLM은 잘못된 숫자를 잘못된 연도와 짝지어 읽게 됩니다.
-- **실제 표에서 칸을 가장 정확히 놓는 것은 openhanji(셀 99.4%, hwpx2md 98.7%)이고, 표 전체가 정답과 똑같은 비율은 unhwp가 가장 높습니다(99.5%).** hwpx2md와 openhanji에는 위의 줄바꿈 문제가 있습니다. kordoc은 빈 행을 생략하고 표의 제목 행을 표 위 문단으로 빼는데, 읽기에는 합리적이지만 이 벤치에서는 칸 위치 감점(95.1%)으로 나타납니다.
+- **공개 HWPX에서 셀 위치 정확도는 rhwp-python이 99.8%로 가장 높았고, 표 전체가 정답과 일치한 비율은 unhwp가 99.5%로 가장 높았습니다.** hwpx2md와 openhanji에는 위의 줄바꿈 문제가 있습니다. kordoc은 빈 행을 생략하고 표의 제목 행을 표 위 문단으로 빼는데, 읽기에는 합리적이지만 이 벤치에서는 칸 위치 감점(95.1%)으로 나타납니다.
 
+- **rhwp-python은 7번 합성 문서의 중첩 표에서 안쪽 셀 6개를 누락합니다.** HWP와 HWPX 모두 파싱된 표에는 값이 남아 있고 Markdown으로 내보낼 때 빠졌습니다. [재현 문서와 확인 명령](https://github.com/DanMeon/rhwp-python/issues/35#issuecomment-7438362766)
 - **xberg는 글자는 다 읽지만 표 구조와 순서를 잃습니다.** HWPX에서는 세로 병합 셀 아래 칸이 왼쪽으로 밀리고, HWP에서는 표가 구역 끝으로 몰립니다. 고친 PR 4건을 올려 두었습니다.
 - **pyhwp `hwp5html`은 누름틀 안의 글자를 버립니다.** 정부 서식은 본문을 누름틀에 넣는 경우가 많아 본문 문단이 통째로 빠집니다(90.2%). 고친 PR을 올려 두었습니다.
 
