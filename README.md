@@ -262,6 +262,9 @@ Open a pull request with the adapter, the requirement line and the updated
 [CONTRIBUTING.md](CONTRIBUTING.md) for details, including how to propose test
 documents.
 
+Looking for a place to start? The [good first issues](https://github.com/RionHwang0/hwp-parser-bench/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22) are small and
+self-contained: one parser adapter or one synthetic test document each.
+
 ## License
 
 Code: MIT. Public documents are not redistributed; `corpus/public/manifest.json`
@@ -284,4 +287,4 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 
 채점 방식, 정답 생성 방법, 한계는 위 영문 본문에 있습니다. 설정이 잘못된 파서가 있으면 이슈나 PR로 알려 주세요.
 
-**파서를 직접 추가해 주세요.** 파서 하나가 [`bench/adapters/`](bench/adapters/)의 작은 파일 하나입니다. [`_template.py`](bench/adapters/_template.py)를 복사해 채우고 `python -m bench.run --parsers 내-파서`로 내 파서만 돌린 뒤 PR을 보내면 됩니다. 자세한 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다.
+**파서를 직접 추가해 주세요.** 파서 하나가 [`bench/adapters/`](bench/adapters/)의 작은 파일 하나입니다. [`_template.py`](bench/adapters/_template.py)를 복사해 채우고 `python -m bench.run --parsers 내-파서`로 내 파서만 돌린 뒤 PR을 보내면 됩니다. 자세한 방법은 [CONTRIBUTING.md](CONTRIBUTING.md)에 있습니다. 처음이라면 [good first issue 목록](https://github.com/RionHwang0/hwp-parser-bench/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)에서 시작해 보세요. 파서 하나, 합성 문서 하나 단위의 작은 작업입니다.
