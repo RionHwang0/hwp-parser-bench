@@ -15,7 +15,7 @@ import statistics
 from pathlib import Path
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"
-METRICS = ["text", "order", "footnotes", "table_text", "table_cells", "table_exact"]
+METRICS = ["text", "order", "headings", "footnotes", "table_text", "table_cells", "table_exact"]
 GROUPS = [
     ("synthetic", "hwpx", "Synthetic HWPX (generated ground truth)"),
     ("synthetic", "hwp", "Synthetic HWP (experimental HWP writer, see notes)"),
@@ -66,11 +66,12 @@ def render(data) -> str:
         if not table:
             continue
         out += [f"## {title}", "", f"{len(docs)} documents. Scores in %, failures count as 0.", ""]
-        out += ["| Parser | Succeeded | Text | Order | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |",
-                "|---|---|---|---|---|---|---|---|---|"]
+        out += ["| Parser | Succeeded | Text | Order | Headings | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |",
+                "|---|---|---|---|---|---|---|---|---|---|"]
         for l in table:
             out.append(
-                f"| {l['parser']} | {l['ok']}/{l['docs']} | {fmt(l['text'])} | {fmt(l['order'])} | {fmt(l['footnotes'])} "
+                f"| {l['parser']} | {l['ok']}/{l['docs']} | {fmt(l['text'])} | {fmt(l['order'])} "
+                f"| {fmt(l['headings'])} | {fmt(l['footnotes'])} "
                 f"| {fmt(l['table_text'])} | {fmt(l['table_cells'])} | {fmt(l['table_exact'])} | {fmt(l['median_ms'], pct=False)} |"
             )
         out.append("")

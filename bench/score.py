@@ -4,6 +4,7 @@ Metrics (all between 0 and 1):
 
 * ``text``: share of ground-truth paragraphs found in the output.
 * ``order``: share of found paragraphs that appear in document order.
+* ``headings``: share of tagged reference headings recovered as headings.
 * ``footnotes``: share of footnote texts found in the output.
 * ``table_cells``: share of table cells whose text appears at the right
   (row, column) of the matching output table. Positions covered by a merged
@@ -30,6 +31,7 @@ from __future__ import annotations
 
 import html
 import re
+from collections import Counter
 from html.parser import HTMLParser
 from typing import List, Optional
 
@@ -68,6 +70,118 @@ def norm(text: Optional[str], output: bool = False) -> str:
         text = _AUTOLINK.sub(r"\1", text)
     text = html.unescape(_TAGS.sub("", text))
     return _NOISE.sub("", text)
+
+
+# --------------------------------------------------------------- headings
+
+
+_HTML_HEADING_TAGS = {f"h{level}" for level in range(1, 7)}
+_ATX_HEADING = re.compile(r"^ {0,3}#{1,6}(?:[ \t]+(.*))?$")
+_SETEXT_UNDERLINE = re.compile(r"^ {0,3}(?:=+|-+)[ \t]*$")
+_CODE_FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
+_CODE_SPAN = re.compile(r"(?<![\\`])(`+)(?!`).*?(?<!`)\1(?!`)", re.S)
+_ESCAPED_TAG = re.compile(r"(?<!\\)(?:\\\\)*\\<")
+_HTML_COMMENT = re.compile(r"<!--.*?(?:-->|\Z)", re.S)
+_PARAGRAPH_BREAK = re.compile(
+    r"^ {0,3}(?:[>|]|(?:[-+*]|\d{1,9}[.)])[ \t]+|</?[A-Za-z][A-Za-z0-9-]*[ \t>/])"
+    r"|^[ \t]*([*_-])(?:[ \t]*\1){2,}[ \t]*$"
+)
+_OUTLINE_LABEL = re.compile(r"^\s*(?:\d+(?:\.\d+)*|[A-Za-z가-힣])[.)][ \t]+")
+
+
+class _HeadingParser(HTMLParser):
+    """Extract heading text, including text inside inline elements."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=False)
+        self.headings: list[str] = []
+        self.tag: str | None = None
+        self.parts: list[str] = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in _HTML_HEADING_TAGS:
+            self.tag = tag
+            self.parts.clear()
+        elif tag == "br" and self.tag:
+            self.parts.append(" ")
+
+    def handle_endtag(self, tag):
+        if tag == self.tag:
+            self.headings.append("".join(self.parts))
+            self.tag = None
+
+    def handle_data(self, data):
+        if self.tag:
+            self.parts.append(data)
+
+    def handle_entityref(self, name):
+        self.handle_data(f"&{name};")
+
+    def handle_charref(self, name):
+        self.handle_data(f"&#{name};")
+
+
+def _markdown_lines(text: str):
+    """Yield output lines outside fenced and indented code."""
+    fence = ""
+    for line in text.splitlines():
+        marker = _CODE_FENCE.fullmatch(line)
+        if fence:
+            if marker and marker[1].startswith(fence) and not marker[2].strip():
+                fence = ""
+        elif marker and (marker[1].startswith("~") or "`" not in marker[2]):
+            fence = marker[1]
+        elif not line.startswith(("    ", "\t")):
+            yield line
+            continue
+        yield ""
+
+
+def output_headings(text: str, fmt: str) -> list[str]:
+    """Read ATX and setext Markdown headings and HTML h1 through h6."""
+    headings = []
+    if fmt == "markdown":
+        text = _HTML_COMMENT.sub(lambda m: "\n" * m[0].count("\n"), "\n".join(_markdown_lines(text)))
+        paragraph = []
+        html_lines = []
+        for line in text.splitlines():
+            atx = _ATX_HEADING.fullmatch(line)
+            if atx:
+                headings.append(atx[1] or "")
+                paragraph.clear()
+                html_lines.append("")
+                continue
+            html_lines.append(line)
+            if _SETEXT_UNDERLINE.fullmatch(line):
+                if paragraph:
+                    headings.append(" ".join(paragraph))
+                paragraph.clear()
+            elif not line.strip() or _PARAGRAPH_BREAK.match(line):
+                paragraph.clear()
+            else:
+                paragraph.append(line)
+        text = _CODE_SPAN.sub("", "\n".join(html_lines))
+        text = _ESCAPED_TAG.sub("&lt;", text)
+    parser = _HeadingParser()
+    parser.feed(text)
+    parser.close()
+    return headings + parser.headings
+
+
+def _heading_counts(truth: dict, output: str, fmt: str) -> tuple[int, int]:
+    expected = Counter(
+        value for block in truth["blocks"] if block.get("heading_level") and (value := norm(block["text"]))
+    )
+    if not expected:
+        return 0, 0
+    found: Counter[str] = Counter()
+    for text in output_headings(output, fmt):
+        value = norm(text, output=True)
+        if value not in expected:
+            # Some converters add the document's automatic outline label to the heading.
+            value = norm(_OUTLINE_LABEL.sub("", text), output=True)
+        found[value] += 1
+    return sum((expected & found).values()), sum(expected.values())
 
 
 # ----------------------------------------------------------------- tables
@@ -238,6 +352,7 @@ def score(truth: dict, output: str, fmt: str) -> dict:
 
     notes = [n for n in truth.get("footnotes", []) if norm(n)]
     notes_found = sum(1 for n in notes if norm(n) in plain)
+    headings_found, headings_total = _heading_counts(truth, output, fmt)
 
     tables = [b for b in truth["blocks"] if is_data_table(b)]
     grids = output_tables(output, fmt)
@@ -273,6 +388,7 @@ def score(truth: dict, output: str, fmt: str) -> dict:
     return {
         "text": ratio(found, len(paragraphs)),
         "order": ratio(in_order, found),
+        "headings": ratio(headings_found, headings_total),
         "footnotes": ratio(notes_found, len(notes)),
         "table_cells": ratio(cells_correct, cells_total),
         "table_exact": ratio(exact, len(tables)),
