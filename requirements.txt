@@ -8,6 +8,7 @@ pyhwpxlib==0.18.3
 pyhwp==0.1b15
 rhwp-python==0.8.1
 xberg==1.5.5
+syhwp==0.0.8
 llama-index-readers-hwp==0.7.0
 # Corpus generation (not benchmarked)
 python-hwpx==7.1.0
