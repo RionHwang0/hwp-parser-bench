@@ -52,7 +52,7 @@ class Case:
 
     def heading(self, text: str, level: int = 1) -> None:
         self.doc.add_heading(text, level)
-        self.blocks.append({"type": "p", "text": text})
+        self.blocks.append({"type": "p", "text": text, "heading_level": level})
 
     def para(self, text: str):
         paragraph = self.doc.add_paragraph(text)

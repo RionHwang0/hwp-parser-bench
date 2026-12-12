@@ -171,9 +171,8 @@ paragraphs matched in order (`text=1.000 order=1.000`).
 
 ## Scoring
 
-All text comparisons remove whitespace, Markdown/HTML markup, bullet glyphs
-(□ ○ ◦ ․ -) and symbol-font characters from both sides, so formatting choices
-never cost points; only missing, garbled or misplaced content does. Markdown
+Text comparisons remove whitespace, Markdown/HTML markup, bullet glyphs
+(□ ○ ◦ ․ -) and symbol-font characters from both sides. Markdown
 images are dropped (a parser may place one mid-sentence where the picture is
 anchored), links count as their label and autolinks as their URL. The HWPX
 reference includes the text of text boxes and drawing captions, as paragraphs
@@ -183,6 +182,7 @@ after the paragraph that anchors them (in a table cell, as part of the cell).
 |---|---|
 | Text | Share of reference paragraphs found in the output |
 | Order | Share of found paragraphs that appear in document order |
+| Headings | Share of tagged synthetic headings retained as Markdown or HTML headings |
 | Footnotes | Share of footnote texts found |
 | Table text | Share of non-empty data-table cells whose text appears anywhere |
 | Table cells | Share of data-table cells at the right (row, column) of the matching output table |
@@ -195,6 +195,9 @@ after the paragraph that anchors them (in a table cell, as part of the cell).
   HTML output with `rowspan`/`colspan` is expanded before comparison.
 - **Nested tables** are scored as separate tables; the cell that holds one
   may also contain its text.
+- **Headings** match by normalized text. Heading levels and automatic outline
+  labels added by a parser do not affect the score. The metric applies to
+  synthetic cases with explicitly tagged headings.
 - **Failures** count as 0 for every metric of that document.
 - **Time** is the median of a second, warm call per document inside a fresh
   process; for kordoc it includes starting Node.js, as in normal CLI use.
@@ -208,8 +211,8 @@ after the paragraph that anchors them (in a table cell, as part of the cell).
   Text in drawing objects (text boxes) is not part of the reference.
 - **Public HWP:** HWP 5.0 is a binary format with no independent reader, so
   the reference is the `PrvText` stream Hancom Office writes when saving. It
-  covers only the start of each document and has no table structure, so HWP
-  files are scored on text only.
+  covers only the start of each document. Public HWP scores use its paragraphs
+  to measure text and reading order.
 
 ## Limitations
 
@@ -222,8 +225,7 @@ after the paragraph that anchors them (in a table cell, as part of the cell).
 - Press releases are short, table-heavy documents. The second collection pass
   brought in forms, nested tables, text boxes and a few equations, but long
   reports are not covered yet.
-- HWP files are scored on text only: their reference is the preview text, which
-  has no table structure.
+- Public HWP scores reflect the preview text stored by Hancom Office.
 - Default options throughout; some parsers have flags that may change results.
 - python-hwpx builds the synthetic corpus, so it is not benchmarked.
 

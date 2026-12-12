@@ -4,11 +4,13 @@
  "blocks": [
   {
    "type": "p",
-   "text": "2026년 디지털 행정 추진계획"
+   "text": "2026년 디지털 행정 추진계획",
+   "heading_level": 1
   },
   {
    "type": "p",
-   "text": "1. 세부 과제"
+   "text": "1. 세부 과제",
+   "heading_level": 2
   },
   {
    "type": "p",
@@ -28,7 +30,8 @@
   },
   {
    "type": "p",
-   "text": "2. 세부 과제"
+   "text": "2. 세부 과제",
+   "heading_level": 2
   },
   {
    "type": "p",
@@ -48,7 +51,8 @@
   },
   {
    "type": "p",
-   "text": "3. 세부 과제"
+   "text": "3. 세부 과제",
+   "heading_level": 2
   },
   {
    "type": "p",
