@@ -1,0 +1,23 @@
+{
+ "name": "14_endnotes",
+ "description": "Two paragraphs with endnotes collected at the end",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "도서관은 토요일에도 문을 엽니다."
+  },
+  {
+   "type": "p",
+   "text": "자료실에서는 지도를 빌릴 수 있습니다."
+  },
+  {
+   "type": "p",
+   "text": "토요일 이용 시간은 오전 아홉 시부터 오후 한 시까지입니다."
+  },
+  {
+   "type": "p",
+   "text": "지도 대출 기간은 일주일입니다."
+  }
+ ],
+ "footnotes": []
+}

@@ -141,6 +141,19 @@ def floating_caption() -> Case:
     return c
 
 
+def endnotes() -> Case:
+    c = Case("14_endnotes", "Two paragraphs with endnotes collected at the end")
+    notes = [
+        ("도서관은 토요일에도 문을 엽니다.", "토요일 이용 시간은 오전 아홉 시부터 오후 한 시까지입니다."),
+        ("자료실에서는 지도를 빌릴 수 있습니다.", "지도 대출 기간은 일주일입니다."),
+    ]
+    for body, note in notes:
+        c.doc.notes.add_endnote(note, paragraph=c.para(body))
+    # Endnotes follow the body in reference order.
+    c.blocks.extend({"type": "p", "text": note} for _, note in notes)
+    return c
+
+
 def build() -> list:
     rng = random.Random(20261204)
     cases = []
@@ -253,6 +266,7 @@ def build() -> list:
     cases.append(c)
 
     cases.append(floating_caption())
+    cases.append(endnotes())
 
     for case in cases:
         case.save()
