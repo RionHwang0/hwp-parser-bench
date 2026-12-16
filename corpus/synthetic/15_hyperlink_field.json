@@ -1,0 +1,15 @@
+{
+ "name": "15_hyperlink_field",
+ "description": "One sentence whose text runs through a hyperlink and a filled-in click-here field (누름틀)",
+ "blocks": [
+  {
+   "type": "p",
+   "text": "자세한 내용은 정부24 안내에서 확인하고, 담당자 홍길동에게 문의한다."
+  },
+  {
+   "type": "p",
+   "text": "문의 전화는 044-205-1234이다."
+  }
+ ],
+ "footnotes": []
+}

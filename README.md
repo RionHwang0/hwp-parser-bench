@@ -54,12 +54,13 @@ returned only Hancom's "newer viewer needed" notice. One file's
 stored preview text mixes in an earlier draft, which costs every parser the
 same third of that file.
 
-### Synthetic documents: 13 cases with exact ground truth
+### Synthetic documents: 14 cases with exact ground truth
 
 Merged header cells, row-spanning category columns, an application-form
 layout, multi-paragraph cells, a nested table, empty cells, footnotes,
-interleaved text and tables, a 12-column table, a 260-block report and a floating
-picture with a caption. Each case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.md).
+interleaved text and tables, a 12-column table, a 260-block report, a floating
+picture with a caption, and a sentence that carries a hyperlink and a click-here
+(누름틀) field. Each case exists as HWPX and HWP. Full tables: [results/summary.md](results/summary.md).
 
 | Parser | HWPX table cells | HWPX tables exact | Footnotes | HWP table cells |
 |---|---|---|---|---|
@@ -165,7 +166,11 @@ paragraphs matched in order (`text=1.000 order=1.000`).
   paragraphs in order).
 - **pyhwp's `hwp5html` drops text inside fields.** Government templates put
   the body in click-here fields (누름틀), so whole body paragraphs disappear
-  (90.2% text).
+  (90.2% text). The synthetic hyperlink/field case shows the same loss on a
+  single sentence: the link label and the field content both go missing from
+  `hwp5html`'s HWP output, so that document scores 0.5 text. llama-index-hwp
+  keeps those words but leaves the field's control bytes in the text, so there
+  the sentence does not match either.
 - **pyhwp2md's HWP path renders whole documents as table rows**, losing
   most text and all structure (8.3% text); its HWPX path works.
 
@@ -276,7 +281,7 @@ lists their korea.kr sources (Korea Open Government License) and checksums.
 
 ## 한국어 요약
 
-공개된 HWP/HWPX → Markdown 파서 10종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 198건(HWPX 105, HWP 93)과 정답이 있는 합성 문서 13종입니다. 보도자료는 중첩 표, 글상자, 표 캡션, 수식, 서식이 들어간 까다로운 문서를 포함합니다. 새 합성 문서는 그림 캡션이 한 문장을 두 조각으로 가르는 오류를 검사합니다. [재현 방법](#check-floating-caption-reading-order-before-a-release)
+공개된 HWP/HWPX → Markdown 파서 10종을 RAG 관점에서 비교했습니다. 대상은 실제 정부 보도자료 198건(HWPX 105, HWP 93)과 정답이 있는 합성 문서 14종입니다. 보도자료는 중첩 표, 글상자, 표 캡션, 수식, 서식이 들어간 까다로운 문서를 포함합니다. 새 합성 문서는 그림 캡션이 한 문장을 두 조각으로 가르는 오류를 검사합니다. [재현 방법](#check-floating-caption-reading-order-before-a-release) 하이퍼링크와 누름틀 안의 글자가 본문에 남는지 보는 문서도 하나 더 있습니다.
 
 - **unhwp와 kordoc이 가장 무난합니다.** HWP와 HWPX를 모두 읽고, 본문 누락이 없고(unhwp는 암호화된 배포용 문서 1건 제외), 각주도 보존합니다. unhwp는 매우 빠르고(문서당 1~3ms), kordoc은 PDF·DOCX·스캔 이미지까지 처리합니다.
 - **HWPX 파서 3종(hwpx2md, openhanji, airun-hwp)은 문단 안 줄바꿈(Shift+Enter) 뒤의 글자를 버립니다.** 실제 보도자료에서 본문 재현율이 95.6~95.8%에 그쳤습니다. "붙임 1. … 2. … 3. …" 목록이 첫 항목만 남는 식입니다.
