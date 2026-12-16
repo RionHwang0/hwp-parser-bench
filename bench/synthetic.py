@@ -141,6 +141,26 @@ def floating_caption() -> Case:
     return c
 
 
+def hyperlink_field() -> Case:
+    c = Case(
+        "15_hyperlink_field",
+        "One sentence whose text runs through a hyperlink and a filled-in click-here field (누름틀)",
+    )
+    before, link_text = "자세한 내용은 ", "정부24 안내"
+    between, field_text, after = "에서 확인하고, 담당자 ", "홍길동", "에게 문의한다."
+    paragraph = c.doc.add_paragraph(before)
+    paragraph.add_hyperlink("https://www.gov.kr/portal/main", link_text)
+    paragraph.add_run(between)
+    field = c.doc.fields.add("담당자", prompt="이름을 입력하세요", paragraph=paragraph)
+    field.value = field_text
+    paragraph.add_run(after)
+
+    # The sentence is one paragraph: link label and field content stay in place.
+    c.blocks.append({"type": "p", "text": before + link_text + between + field_text + after})
+    c.para("문의 전화는 044-205-1234이다.")
+    return c
+
+
 def build() -> list:
     rng = random.Random(20261204)
     cases = []
@@ -253,6 +273,7 @@ def build() -> list:
     cases.append(c)
 
     cases.append(floating_caption())
+    cases.append(hyperlink_field())
 
     for case in cases:
         case.save()
