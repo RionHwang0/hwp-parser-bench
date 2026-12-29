@@ -1,6 +1,6 @@
 # Results
 
-Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, llama-index-hwp 0.7.0, openhanji 0.1.0, pyhwp 0.1b15, pyhwp-txt 0.1b15, pyhwp2md 0.1.3, pyhwpxlib 0.18.3, rhwp-python 0.8.1, syhwp 0.0.8, unhwp 0.24.2, xberg 1.5.5
+Parser versions: airun-hwp 0.3.1, hwpforge 0.20.4, hwpx2md 0.1.0, kordoc 4.25.41, llama-index-hwp 0.7.0, openhanji 0.1.0, pyhwp 0.1b15, pyhwp-txt 0.1b15, pyhwp2md 0.1.3, pyhwpxlib 0.18.3, rhwp-python 0.8.1, syhwp 0.0.8, unhwp 0.24.2, xberg 1.5.5
 
 ## Synthetic HWPX (generated ground truth)
 
@@ -9,6 +9,7 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, llama-index-hwp
 | Parser | Succeeded | Text | Order | Headings | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|---|
 | kordoc | 13/13 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 269 |
+| hwpforge | 13/13 | 95.2 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 100.0 | 3 |
 | openhanji | 13/13 | 95.2 | 100.0 | 37.5 | 0.0 | 100.0 | 100.0 | 100.0 | 3 |
 | unhwp | 13/13 | 95.2 | 100.0 | 40.0 | 100.0 | 100.0 | 100.0 | 100.0 | 1 |
 | hwpx2md | 13/13 | 95.2 | 100.0 | 37.5 | 0.0 | 100.0 | 95.0 | 95.0 | 2 |
@@ -42,6 +43,7 @@ Parser versions: airun-hwp 0.3.1, hwpx2md 0.1.0, kordoc 4.25.41, llama-index-hwp
 
 | Parser | Succeeded | Text | Order | Headings | Footnotes | Table text | Table cells | Tables exact | Median time (ms) |
 |---|---|---|---|---|---|---|---|---|---|
+| hwpforge | 101/101 | 99.9 | 99.5 | – | – | 100.0 | 100.0 | 99.3 | 17 |
 | rhwp-python | 105/105 | 99.5 | 98.4 | – | – | 99.9 | 99.8 | 98.8 | 5 |
 | openhanji | 105/105 | 95.8 | 98.9 | – | – | 99.3 | 99.4 | 92.3 | 12 |
 | unhwp | 105/105 | 100.0 | 100.0 | – | – | 100.0 | 99.3 | 99.5 | 2 |
